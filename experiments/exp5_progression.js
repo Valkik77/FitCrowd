@@ -5,11 +5,12 @@ const out=await page.evaluate(()=>{const F=window.__fc;F.setP({loc:'gym',eqBy:{g
  const B=F.CORE.find(e=>e.id==='Barbell_Bench_Press_-_Medium_Grip'),D=F.CORE.find(e=>e.id==='Dumbbell_Bench_Press'),PU=F.CORE.find(e=>e.id==='Pushups');
  const T=[ // [name, exercise, history, slot reps, expected weight or null, expected text fragment]
   ['無紀錄 → 提示先記錄',B,[], '8–12',undefined,'第一次'],
-  ['槓鈴 12 下（達上限）→ +2.5 kg',B,[{w:40,r:12,rpe:7}],'8–12',42.5,'42.5'],
+  ['槓鈴 40 kg 12 下（達上限）→ +2.5 kg',B,[{w:40,r:12,rpe:7}],'8–12',42.5,'42.5'],
   ['槓鈴 10 下（範圍內）→ 同重量多 1 下',B,[{w:40,r:10,rpe:7}],'8–12',40,'多做 1 下'],
   ['槓鈴 6 下（低於下限）→ 約 −10%',B,[{w:40,r:6,rpe:8}],'8–12',35,'35'],
   ['RPE 9 → 維持',B,[{w:40,r:12,rpe:9}],'8–12',40,'維持'],
-  ['啞鈴 15 下（10–15 上限）→ +2 kg',D,[{w:14,r:15,rpe:7}],'10–15',16,'16'],
+  ['啞鈴 15 下（10–15 上限）→ 約 +5%，取 1 kg 單位',D,[{w:14,r:15,rpe:7}],'10–15',15,'15'],
+  ['槓鈴 100 kg 12 下 → +5 kg',B,[{w:100,r:12,rpe:7}],'8–12',105,'105'],
   ['徒手 15 下 → 多 1 下',PU,[{w:0,r:15,rpe:7}],'8–12',undefined,'16'],
   ['忙碌模式 6–10，10 下 → +2.5 kg',B,[{w:50,r:10,rpe:8}],'6–10',52.5,'52.5']];
  const prog=T.map(([name,e,h,reps,w,frag])=>{F.setProg(h.length?{[e.id]:h}:{});const s=F.suggest(e,{reps});return{name,expectW:w??null,gotW:s.w??null,text:s.txt,pass:(s.w??undefined)===w&&s.txt.includes(frag)}});

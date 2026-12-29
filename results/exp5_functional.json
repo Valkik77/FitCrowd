@@ -1,7 +1,7 @@
 {
   "progression": {
-    "n": 8,
-    "pass": 8,
+    "n": 9,
+    "pass": 9,
     "cases": [
       {
         "name": "無紀錄 → 提示先記錄",
@@ -11,7 +11,7 @@
         "pass": true
       },
       {
-        "name": "槓鈴 12 下（達上限）→ +2.5 kg",
+        "name": "槓鈴 40 kg 12 下（達上限）→ +2.5 kg",
         "expectW": 42.5,
         "gotW": 42.5,
         "text": "上次 40 kg × 12，已達上限 → 今天 42.5 kg",
@@ -39,10 +39,17 @@
         "pass": true
       },
       {
-        "name": "啞鈴 15 下（10–15 上限）→ +2 kg",
-        "expectW": 16,
-        "gotW": 16,
-        "text": "上次 14 kg × 15，已達上限 → 今天 16 kg",
+        "name": "啞鈴 15 下（10–15 上限）→ 約 +5%，取 1 kg 單位",
+        "expectW": 15,
+        "gotW": 15,
+        "text": "上次 14 kg × 15，已達上限 → 今天 15 kg",
+        "pass": true
+      },
+      {
+        "name": "槓鈴 100 kg 12 下 → +5 kg",
+        "expectW": 105,
+        "gotW": 105,
+        "text": "上次 100 kg × 12，已達上限 → 今天 105 kg",
         "pass": true
       },
       {

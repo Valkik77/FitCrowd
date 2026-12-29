@@ -3,7 +3,7 @@
 const http=require('http'),fs=require('fs'),path=require('path');
 const {chromium}=require('playwright');
 const APP=path.join(__dirname,'..','app');
-const HOOK=`window.__fc={CORE,PARTS,PRI,FULL,GROUPS,DEF,JOINTS,RULES,REPS,MU,
+const HOOK=`window.__fc={CORE,PARTS,PRI,FULL,GROUPS,DEF,JOINTS,RULES,MU,
  getP:()=>P,setP:x=>{P=Object.assign({},P,x)},generate,getPlan:()=>plan,cands,reqSet,okEx,judge,suggest,
  setProg:x=>{PROG=x},setBlocked:x=>{blocked=x},setChosen:x=>{chosen=x},eqSections,isLoaded,
  lastPlan:()=>store.get('lastPlan3',null)};\n`;

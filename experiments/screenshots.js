@@ -17,7 +17,7 @@ const {open}=require('./harness');const D=(process.env.OUT||'../docs/screenshots
  await page.evaluate(()=>scrollTo(0,0));await page.waitForTimeout(150);await page.screenshot({path:D+'my_plan.png'});
  await page.click('[data-src=auto]');
  await page.goto(page.url().split('#')[0]+'#library');await page.waitForTimeout(1200);await page.fill('#q','wrist');await page.waitForTimeout(300);await page.screenshot({path:D+'library.png'});
- await page.goto(page.url().split('#')[0]+'#crowd');await page.waitForTimeout(600);await page.click('#v-crowd details summary');await page.waitForTimeout(200);await page.screenshot({path:D+'crowd_reports.png'});
+ await page.goto(page.url().split('#')[0]+'#crowd');await page.waitForTimeout(600);await page.screenshot({path:D+'crowd_reports.png'});
  await close();
  ({page,close}=await open({viewport:{width:400,height:860},noImages,scale:2}));
  await page.click('#gen');await page.click('#list [data-tomy]');await page.click('[data-src=mine]');await page.waitForTimeout(500);

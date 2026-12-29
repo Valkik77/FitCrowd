@@ -154,7 +154,6 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <label data-i="painLabel"></label><div class="chips" id="pain"></div>
    <label for="sev" data-i="sev"></label><select id="sev"></select>
    <label for="mode" data-i="mode"></label><select id="mode"></select>
-   <div id="offWrap" hidden><label for="off" data-i="weeksOff"></label><input id="off" type="number" min="1" max="104" value="6"></div>
    <div class="row" style="margin-top:16px"><button class="pri" id="gen" data-i="gen"></button><button id="reset" data-i="reset"></button></div>
   </aside>
   <div>
@@ -204,7 +203,6 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <p class="small" data-i="crowdNote"></p>
    <div id="dbNote" role="status"></div>
    <div id="reps"></div>
-   <details style="margin-top:14px"><summary data-i="demoTitle"></summary><div id="demoReps"></div></details>
   </div>
   <div class="card">
    <h2 data-i="report"></h2>
@@ -225,13 +223,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <table class="stack"><thead><tr><th data-i="pattern"></th><th data-i="exercise"></th><th data-i="dose"></th></tr></thead><tbody id="busyT"></tbody></table>
    <p class="small">Spiering et al., 2021</p>
   </div>
-  <div class="card">
-   <h2><span data-i="backTitle"></span><span class="tent" data-i="tent"></span></h2>
-   <label for="off2" data-i="weeksOff"></label><input id="off2" type="number" min="1" max="104" value="6">
-   <div class="weeks" id="weeks"></div>
-   <p class="small" style="margin-top:10px" data-i="backNote"></p>
   </div>
- </div>
 </section>
 
 <section class="view" id="v-protein">
@@ -276,7 +268,7 @@ eqFor:'{p}會用到的器材',eqNone:'所選部位可徒手訓練，不需勾選
 srcAuto:'系統推薦',srcMine:'我的菜單',myAdd:'加入動作',myAddPh:'輸入動作名稱搜尋（中文或英文）',myCopy:'把系統推薦複製成我的菜單',myClear:'清空我的菜單',
 myEmpty:'我的菜單還是空的。在上面選部位，按「＋」把動作加進來；也可以在系統推薦的菜單裡按「＋ 我的菜單」。',myHow:'選部位 → 按「＋」加入（再按一次取消）。灰色的動作需要你沒勾選的器材。',myMore:'找不到？搜尋全部 876 個動作',toMy:'＋ 我的菜單',inMy:'✓ 已在我的菜單',naEq:'需要的器材沒勾選',repsOther:'其他',addMine:'＋ 加入我的菜單',addedMine:'已加入我的菜單 ✓',up:'上移',down:'下移',del:'移除',sets:'組數',reps:'次數',
 progKg:'重量 kg',progReps:'最後一組次數',progNew:'第一次做：記下重量和次數，下次會自動建議',progUp:'上次 {w0} kg × {r}，已達上限 → 今天 {w} kg',progRep:'上次 {w} kg × {r} → 今天同重量，多做 1 下（目標 {lo}–{hi}）',progHold:'上次 {w} kg 很吃力（RPE ≥ 9）→ 今天維持 {w} kg',progDown:'上次只做到 {r} 下 → 今天降到 {w} kg',progBw:'上次 {r} 下 → 今天試 {n} 下',
-progNote:'加重規則：最後一組做到次數上限就加重（槓鈴、器械 +2.5 kg；啞鈴、壺鈴 +2 kg），沒到上限就同重量多做 1 下；上次 RPE ≥ 9 則維持。簡化自 ACSM（2009）的漸進原則。',progSaved:'已記錄重量與次數，下次菜單會依此建議。',
+progNote:'加重規則：最後一組做到次數上限就加重約 5%（取最接近的重量：槓鈴、器械以 2.5 kg、啞鈴以 1 kg 為單位，至少加一單位），沒到上限就同重量多做 1 下；上次 RPE ≥ 9 則維持。依 ACSM（2009）「超過目標次數就加 2–10% 負荷」的原則。',progSaved:'已記錄重量與次數，下次菜單會依此建議。',
 peakNote:'UC Berkeley 校園健身房，2015/08–2017/03 每 10 分鐘記錄一次人數，共 62,184 筆；下面是每個時段的平均人數。',
 peakSrc:'資料：Kaggle「Crowdedness at the Campus Gym」（Nick Rose，ODbL 授權）。這是美國的校園健身房，不是高雄，用來驗證尖峰圖的做法；在地數據靠右欄「本站打卡」累積。',
 peakLow:'{d}最空：{a}　最擠：{b}',hHour:'時段',hAvg:'平均人數',hCk:'本站打卡',people:'人',
@@ -306,11 +298,11 @@ sGoal:'目標',sMode:'模式',sShort:'精簡',sDur:'預估',sMin:'分鐘',sRest:
 painStop:'<b>{j}疼痛持續：</b>建議先就醫或找物理治療師評估。今天已排除會壓迫這些部位的動作，系統不提供疼痛處理方式。',
 warm:'暖身',warmBase:'5 分鐘輕度有氧，第一個動作先用 50% 重量做 1–2 組',warmCardio:'前 5 分鐘輕鬆速度熱身',
 busyNote:'忙碌期每週做 1 次這份菜單即可維持肌力與肌肉量，重點是強度不要掉（Spiering et al., 2021）。',
-backNoteM:'中斷 {w} 週：先用平常 {p}% 的重量、少 1 組，之後每週加回約 10%。',
+backNoteM:'中斷後回來：每個動作少 1 組，先用能輕鬆完成目標次數的重量，再依每個動作下方的漸進建議逐步加回。',
 cardioNote:'WHO 建議每週 150–300 分鐘中等強度活動。中等強度可用說話測試判斷：能說話，但沒辦法唱歌。',
 noEx:'今天沒有合適動作',noExWhy:'可用器材或不適部位限制了這個項目，已略過',noParts:'請至少選一個部位。',
 setsReps:'組 × 次',hold:'組 × 秒',nearFail:'剩 1–2 下力竭',bBusy:'器材被占',bAlt:'看替代動作',bHurt:'做了不舒服',bInfo:'動作說明',
-altTitle:'替代 {n}（同為{p}，依群眾評分排序）',noAlt:'沒有其他可用替代，試著勾選更多器材。',where:'哪裡不舒服？',votes:'人',demoScore:'示範評分',
+altTitle:'替代 {n}（同為{p}）',noAlt:'沒有其他可用替代，試著勾選更多器材。',where:'哪裡不舒服？',votes:'人',demoScore:'示範評分',
 adapt:'器材改編：資料庫原為 {o}，改用 {n}',adapt2:'器材改編：資料庫未標示器材，改用 {n}',
 iEasy:'輕鬆（熱身／收操）',iMod:'中等強度：能說話、不能唱歌',iInt:'{r} 輪 × 1 分快 + 1 分慢',
 cEq:'只用可用器材',cPain:'避開不適部位',cTime:'在可用時間內',cSrc:'動作與說明取自 free-exercise-db',
@@ -319,9 +311,9 @@ logEmpty:'還沒有紀錄。完成今日菜單後，在「訓練後回饋」送�
 libTitle:'動作資料庫',libNote:'free-exercise-db 全部 876 個動作（Unlicense 公有領域授權）。欄位依原資料；中文名稱目前只翻譯了菜單用到的動作，其餘顯示英文原名。',
 search:'搜尋動作名稱（中文或英文）',allMu:'所有肌群',allEq:'所有器材',allLv:'所有難度',libCount:'符合 {n} 個動作',more:'顯示更多',libLoading:'正在載入動作資料庫…',libFail:'無法載入完整資料庫，下面只列出菜單用的動作。',
 dMu:'主要肌群',dMu2:'次要肌群',dEq:'器材',dLv:'難度',dCat:'類別',dIns:'動作說明',insNote:'資料庫原文（英文），尚未翻譯；依提案，動作要點以資料庫內容為準，不由 LLM 自行編造。',close:'關閉',inMenu:'菜單使用的動作',
-crowdTitle:'群眾回報與可信度',crowdNote:'每則回報經 4 道檢查：與權威指引比對、多人是否一致、時效與回報者經驗、有爭議時標示。通過才會影響推薦。',
+crowdTitle:'群眾回報與可信度',crowdNote:'每則回報經 4 道檢查：與權威指引比對、多人是否一致、時效與回報者經驗、有爭議時標示，並顯示「可採用／附註提醒／不採用」。目前回報不會自動改變菜單。',
 peakTitle:'健身房人潮（真實數據）',
-report:'我要回報',rType:'類型',rText:'內容',rExp:'訓練經驗',rSend:'送出並檢查',demoData:'共享回報為使用者真實輸入；「示範範例」與替代動作的星等評分仍是示範資料。',
+report:'我要回報',rType:'類型',rText:'內容',rExp:'訓練經驗',rSend:'送出並檢查',demoData:'所有回報都是使用者真實輸入，本頁沒有示範資料。',
 t0:'替代動作評分',t1:'不適回報',t2:'尖峰時段',t3:'居家點子',t4:'健身說法',x0:'未滿 1 年',x1:'1–3 年',x2:'3 年以上',
 vOk:'採用',vWarn:'附註提醒',vNo:'不採用',k1:'與權威指引比對',k2:'多人回報一致',k3:'時效與經驗',k4:'爭議標示',
 k1ok:'未發現與 WHO／ISSN／NSCA 矛盾',k2v:'{k} 人回報相同內容',k3v:'{d} 天內・回報者經驗{x}',k4w:'已加註提醒，暫不影響推薦',k4ok:'無爭議',
@@ -337,7 +329,7 @@ eqFor:'Equipment for {p}',eqNone:'These areas can be trained with bodyweight —
 srcAuto:'Suggested',srcMine:'My plan',myAdd:'Add an exercise',myAddPh:'Search exercise name',myCopy:'Copy the suggested plan into My plan',myClear:'Clear My plan',
 myEmpty:'My plan is empty. Pick a body part above and tap “+” to add exercises, or tap “+ My plan” on any suggested exercise.',myHow:'Pick a body part → tap “+” to add (tap again to remove). Greyed-out exercises need equipment you haven’t ticked.',myMore:'Can’t find it? Search all 876 exercises',toMy:'+ My plan',inMy:'✓ In My plan',naEq:'Needs equipment you didn’t tick',repsOther:'Other',addMine:'+ Add to My plan',addedMine:'Added to My plan ✓',up:'Up',down:'Down',del:'Remove',sets:'Sets',reps:'Reps',
 progKg:'Weight kg',progReps:'Reps on last set',progNew:'First time: log the weight and reps; next time you get a suggestion',progUp:'Last {w0} kg × {r}, top of range → today {w} kg',progRep:'Last {w} kg × {r} → same weight, one more rep (target {lo}–{hi})',progHold:'Last {w} kg felt very hard (RPE ≥ 9) → stay at {w} kg',progDown:'Only {r} reps last time → today {w} kg',progBw:'Last {r} reps → try {n} today',
-progNote:'Progression rule: hit the top of the rep range on the last set and the weight goes up (barbell/machines +2.5 kg, dumbbells/kettlebells +2 kg); otherwise same weight, one more rep; RPE ≥ 9 last time means hold. Simplified from ACSM (2009) progression guidance.',progSaved:'Weights and reps saved; the next plan will suggest from them.',
+progNote:'Progression rule: hit the top of the rep range on the last set and the weight goes up about 5% (rounded to the nearest available step: 2.5 kg for barbells and machines, 1 kg for dumbbells, at least one step); otherwise same weight, one more rep; RPE ≥ 9 last time means hold. Based on ACSM (2009): add 2–10% load once you exceed the target reps.',progSaved:'Weights and reps saved; the next plan will suggest from them.',
 peakNote:'UC Berkeley campus gym: head counts every 10 minutes from Aug 2015 to Mar 2017, 62,184 records. Bars show the average number of people per hour.',
 peakSrc:'Data: Kaggle “Crowdedness at the Campus Gym” (Nick Rose, ODbL). This is a US campus gym, not Kaohsiung; it validates the chart method. Local data comes from check-ins (right column).',
 peakLow:'{d} quietest: {a}   busiest: {b}',hHour:'Hour',hAvg:'Avg people',hCk:'Check-ins',people:'people',
@@ -367,11 +359,11 @@ sGoal:'Goal',sMode:'Mode',sShort:'quick',sDur:'Est.',sMin:'min',sRest:'Rest',sSe
 painStop:'<b>Persistent {j} pain:</b> please see a doctor or physical therapist first. Exercises that load these areas are removed today; the system does not give pain treatment advice.',
 warm:'Warm-up',warmBase:'5 min easy cardio, then 1–2 sets of the first exercise at 50% load',warmCardio:'First 5 minutes at an easy pace',
 busyNote:'In busy weeks, doing this once a week is enough to maintain strength and muscle — just keep the intensity up (Spiering et al., 2021).',
-backNoteM:'{w} weeks off: start at {p}% of your usual load with one fewer set, then add about 10% per week.',
+backNoteM:'Coming back after a break: one fewer set per exercise, start with a weight you can finish comfortably, then build back with the progression suggestion under each exercise.',
 cardioNote:'WHO recommends 150–300 minutes of moderate activity per week. Moderate means you can talk, but not sing.',
 noEx:'No suitable exercise today',noExWhy:'Skipped — limited by your equipment or discomfort areas',noParts:'Pick at least one area.',
 setsReps:'sets × reps',hold:'sets × seconds',nearFail:'stop 1–2 reps short of failure',bBusy:'Equipment taken',bAlt:'See substitutes',bHurt:'Felt uncomfortable',bInfo:'How to',
-altTitle:'Substitutes for {n} (same {p}, ranked by crowd rating)',noAlt:'No other substitutes available — try ticking more equipment.',where:'Where does it hurt?',votes:'votes',demoScore:'demo rating',
+altTitle:'Substitutes for {n} (same {p})',noAlt:'No other substitutes available — try ticking more equipment.',where:'Where does it hurt?',votes:'votes',demoScore:'demo rating',
 adapt:'Adapted: database lists {o}; using {n}',adapt2:'Adapted: database lists no equipment; using {n}',
 iEasy:'Easy (warm-up / cool-down)',iMod:'Moderate: you can talk, not sing',iInt:'{r} rounds × 1 min fast + 1 min easy',
 cEq:'Uses only available equipment',cPain:'Avoids discomfort areas',cTime:'Fits your time',cSrc:'Exercises and instructions from free-exercise-db',
@@ -380,9 +372,9 @@ logEmpty:'No sessions yet. Send post-workout feedback after today’s plan and i
 libTitle:'Exercise library',libNote:'All 876 exercises from free-exercise-db (Unlicense, public domain). Fields are as in the original data.',
 search:'Search exercise name',allMu:'All muscles',allEq:'All equipment',allLv:'All levels',libCount:'{n} exercises match',more:'Show more',libLoading:'Loading the exercise library…',libFail:'Could not load the full library; showing the plan exercises only.',
 dMu:'Primary muscles',dMu2:'Secondary muscles',dEq:'Equipment',dLv:'Level',dCat:'Category',dIns:'Instructions',insNote:'Original text from the database.',close:'Close',inMenu:'Used in plans',
-crowdTitle:'Crowd reports & credibility',crowdNote:'Each report goes through 4 checks: compared with guidelines, agreement across users, recency and reporter experience, and a flag when disputed. Only reports that pass affect recommendations.',
+crowdTitle:'Crowd reports & credibility',crowdNote:'Each report goes through 4 checks — compared with guidelines, agreement across users, recency and reporter experience, and a flag when disputed — and is shown as accepted, flagged or rejected. Reports do not change plans automatically yet.',
 peakTitle:'Gym crowd by hour (real data)',
-report:'Send a report',rType:'Type',rText:'Content',rExp:'Training experience',rSend:'Send & check',demoData:'Shared reports are real user input; “Demo examples” and substitute star ratings are still demo data.',
+report:'Send a report',rType:'Type',rText:'Content',rExp:'Training experience',rSend:'Send & check',demoData:'All reports are real user input; there is no demo data on this page.',
 t0:'Substitute rating',t1:'Discomfort report',t2:'Peak hours',t3:'Home idea',t4:'Fitness claim',x0:'Under 1 year',x1:'1–3 years',x2:'3+ years',
 vOk:'Accepted',vWarn:'Flagged',vNo:'Rejected',k1:'Guideline check',k2:'Agreement',k3:'Recency & experience',k4:'Dispute flag',
 k1ok:'No conflict with WHO / ISSN / NSCA found',k2v:'{k} users reported the same',k3v:'within {d} days · reporter {x}',k4w:'Flagged; does not affect recommendations yet',k4ok:'Not disputed',
@@ -417,7 +409,7 @@ const PRI={chest:['press','press','fly','press'],back:['vpull','row','row','lowe
 const HOLD=['Plank','Side_Bridge'];
 const WARM={sh:['彈力帶拉開、肩胛滑牆 各 2×10','Band pull-aparts and wall slides, 2×10 each'],el:['輕重量二頭彎舉 1×15','Light biceps curls, 1×15'],wr:['手腕繞環、跪姿腕伸展 30 秒','Wrist circles and kneeling wrist stretch, 30 s'],lb:['貓牛式、鳥狗式 各 2×8','Cat-cow and bird dog, 2×8 each'],kn:['臀橋、半程徒手蹲 各 2×10','Glute bridges and half squats, 2×10 each'],hip:['90/90 轉髖 每邊 6 下','90/90 hip switches, 6 per side']};
 const hash=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
-const rk={};CORE.forEach(e=>{const key=e.g+e.p;const i=rk[key]=(rk[key]??-1)+1;const h=hash(e.id);e.sc=Math.round((4.7-i*0.12-(h%3)*0.02)*10)/10;e.v=12+h%80});
+const rk={};CORE.forEach(e=>{const key=e.g+e.p;const i=rk[key]=(rk[key]??-1)+1;e.sc=-i});
 const byId=Object.fromEntries(CORE.map(e=>[e.id,e]));
 
 let P=Object.assign({src:'auto',goal:'hyp',parts:['full'],cstyle:'steady',time:'45',loc:'gym',eqBy:{...DEF},pain:[],sev:'1',mode:'normal',off:6},store.get('profile3',{}));
@@ -440,22 +432,21 @@ function drawEq(){const eq=curEq(),secs=eqSections();
 function drawForm(){
  opts($('#goal'),[['hyp','g_hyp'],['cardio','g_cardio'],['hea','g_hea']]);opts($('#loc'),[['gym','l_gym'],['home','l_home'],['out','l_out']]);
  opts($('#sev'),[['1','s1'],['2','s2']]);opts($('#mode'),[['normal','m_normal'],['busy','m_busy'],['back','m_back']]);opts($('#cstyle'),[['steady','cs_steady'],['int','cs_int']]);
- $('#goal').value=P.goal;$('#time').value=P.time;$('#loc').value=P.loc;$('#sev').value=P.sev;$('#mode').value=P.mode;$('#off').value=P.off;$('#cstyle').value=P.cstyle;
+ $('#goal').value=P.goal;$('#time').value=P.time;$('#loc').value=P.loc;$('#sev').value=P.sev;$('#mode').value=P.mode;$('#cstyle').value=P.cstyle;
  $('#parts').innerHTML=PARTS.map(k=>chip('part',k,t('pt_'+k),P.parts.includes(k))).join('');
  $('#partsWrap').hidden=P.goal!=='hyp';$('#cardioWrap').hidden=P.goal!=='cardio';
  document.querySelectorAll('[data-src]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.src===P.src));$('#myTools').hidden=P.src!=='mine';if(P.src==='mine')drawMyPick();
- drawEq();$('#pain').innerHTML=JOINTS.map(k=>chip('pain',k,t('j_'+k),P.pain.includes(k))).join('');$('#offWrap').hidden=P.mode!=='back'}
+ drawEq();$('#pain').innerHTML=JOINTS.map(k=>chip('pain',k,t('j_'+k),P.pain.includes(k))).join('')}
 function readForm(){
- P.goal=$('#goal').value;P.time=$('#time').value;P.sev=$('#sev').value;P.mode=$('#mode').value;P.off=+$('#off').value||1;P.cstyle=$('#cstyle').value;
+ P.goal=$('#goal').value;P.time=$('#time').value;P.sev=$('#sev').value;P.mode=$('#mode').value;P.cstyle=$('#cstyle').value;
  P.parts=[...document.querySelectorAll('input[name=part]:checked')].map(i=>i.value);
  const vis=new Set([...document.querySelectorAll('input[name=eq]')].map(i=>i.value));P.eqBy[P.loc]=[...new Set([...curEq().filter(k=>!vis.has(k)),...[...document.querySelectorAll('input[name=eq]:checked')].map(i=>i.value)])];
  P.pain=[...document.querySelectorAll('input[name=pain]:checked')].map(i=>i.value);
- store.set('profile3',P);$('#partsWrap').hidden=P.goal!=='hyp';$('#cardioWrap').hidden=P.goal!=='cardio';$('#offWrap').hidden=P.mode!=='back'}
+ store.set('profile3',P);$('#partsWrap').hidden=P.goal!=='hyp';$('#cardioWrap').hidden=P.goal!=='cardio'}
 
 const reqSet=e=>{const eq=curEq();return e.req.find(s=>s.r.every(k=>eq.includes(k)))||null};
 const okEx=e=>reqSet(e)&&!blocked.includes(e.id)&&!e.j.some(j=>P.pain.includes(j));
 const cands=(g,p,used=new Set())=>CORE.filter(e=>e.g===g&&e.p===p&&okEx(e)&&!used.has(e.id)).sort((a,b)=>b.sc-a.sc);
-const backF=w=>w<=2?0.9:w<=8?0.7:0.6;
 const eqText=e=>{const s=reqSet(e)||e.req[0];return s.r.length?s.r.map(eqL).join(' + '):t('bw')};
 const thumb=e=>e.img&&e.img[0]?`<img src="${esc(e.img[0])}" alt="" loading="lazy" onerror="this.remove()">`:'';
 
@@ -463,14 +454,15 @@ const LOADED=['barbell','dumbbell','kettlebell','ezbar','plate','smith','cable',
 let PROG=store.get('prog',{}),draft={},MY=store.get('my',[]),lastAuto=[];
 const findEx=id=>byId[id]||MY.find(m=>m.id===id)||(LIB&&LIB.find(x=>x.id===id));
 const isLoaded=e=>{const s=e.req?(reqSet(e)||e.req[0]):null;if(s)return s.r.some(k=>LOADED.includes(k));return !!e.eqRaw&&!['body only','bands','other'].includes(e.eqRaw)};
-const incOf=e=>{const s=e.req?(reqSet(e)||e.req[0]):null;return (s?s.r.some(k=>k==='dumbbell'||k==='kettlebell'):/dumbbell|kettlebell/.test(e.eqRaw||''))?2:2.5};
+const stepOf=e=>{const s=e.req?(reqSet(e)||e.req[0]):null;return (s?s.r.some(k=>k==='dumbbell'||k==='kettlebell'):/dumbbell|kettlebell/.test(e.eqRaw||''))?1:2.5};
+const incOf=(e,w)=>{const st=stepOf(e);return Math.max(st,Math.round(w*0.05/st)*st)};
 const rRange=r=>{const m=String(r||'').match(/(\d+)\D+(\d+)/);return m?[+m[1],+m[2]]:[8,12]};
 const r1=x=>Math.round(x*10)/10;
 function suggest(e,s){const h=PROG[e.id];const [lo,hi]=rRange(s.reps);if(!h||!h.length)return{txt:t('progNew')};const L=h[h.length-1];
- if(!isLoaded(e)||!L.w)return{txt:t('progBw',{r:L.r,n:L.r+1})};const inc=incOf(e);
+ if(!isLoaded(e)||!L.w)return{txt:t('progBw',{r:L.r,n:L.r+1})};const inc=incOf(e,L.w),st=stepOf(e);
  if(L.rpe>=9)return{w:L.w,txt:t('progHold',{w:L.w})};
  if(L.r>=hi){const w=r1(L.w+inc);return{w,txt:t('progUp',{w0:L.w,r:L.r,w})}}
- if(L.r<lo){const w=r1(Math.max(0,Math.round(L.w*0.9/inc)*inc));return{w,txt:t('progDown',{r:L.r,w})}}
+ if(L.r<lo){const w=r1(Math.max(0,Math.round(L.w*0.9/st)*st));return{w,txt:t('progDown',{r:L.r,w})}}
  return{w:L.w,txt:t('progRep',{w:L.w,r:L.r,lo,hi})}}
 function progBox(e,s){if(s.hold||s.min!=null)return '';const sg=suggest(e,s),d=draft[e.id]||{},id=esc(e.id);
  return `<div class="prog"><span class="sug">${esc(sg.txt)}</span><span class="row">${isLoaded(e)?`<label>${t('progKg')}<input type="number" inputmode="decimal" step="0.5" min="0" data-pw="${id}" value="${esc(d.w??sg.w??'')}"></label>`:''}<label>${t('progReps')}<input type="number" inputmode="numeric" min="0" max="200" data-pr="${id}" value="${esc(d.r??'')}"></label></span></div>`}
@@ -523,7 +515,6 @@ function cardioPlan(){const total=+P.time;const c=cands('cardio','cardio');if(!c
 
 function generate(){if(P.src==='mine'){genMine();return}
  const goal=P.mode==='busy'?'hyp':P.goal;const rest={hyp:90,hea:60,cardio:0}[goal];
- let pct=100;if(P.mode==='back')pct=Math.round(backF(P.off)*100);
  const slots=buildSlots();let dur=0;
  if(slots==='cardio'){plan=cardioPlan();dur=plan.reduce((a,s)=>a+s.min,0)}
  else{const used=new Set(),cnt={};
@@ -538,21 +529,21 @@ function generate(){if(P.src==='mine'){genMine();return}
   dur=8+plan.filter(s=>s.ex).reduce((a,s)=>a+(s.min??(s.sets*(rest+45)/60+1)),0)}
  $('#short').textContent=t(shortMode?'shortOff':'shortOn');$('#short').hidden=P.goal==='cardio'&&P.mode!=='busy';
  const partTxt=P.goal==='hyp'&&P.mode!=='busy'?' · '+P.parts.map(k=>t('pt_'+k)).join(SEP()):'';
- $('#sum').innerHTML=`<span>${t('sGoal')} <b>${esc(t('g_'+P.goal).replace(/（.*）|\s\(.*\)/,''))}${esc(partTxt)}</b></span><span>${t('sMode')} <b>${t('m_'+P.mode)}${shortMode?' · '+t('sShort'):''}</b></span><span>${t('sDur')} <b>${Math.round(dur)} ${t('sMin')}</b></span>${rest?`<span>${t('sRest')} <b>${rest} ${t('sSec')}</b></span>`:''}${P.mode==='back'?`<span>${t('sLoad')} <b>${t('sLoadV',{p:pct})}</b></span>`:''}`;
+ $('#sum').innerHTML=`<span>${t('sGoal')} <b>${esc(t('g_'+P.goal).replace(/（.*）|\s\(.*\)/,''))}${esc(partTxt)}</b></span><span>${t('sMode')} <b>${t('m_'+P.mode)}${shortMode?' · '+t('sShort'):''}</b></span><span>${t('sDur')} <b>${Math.round(dur)} ${t('sMin')}</b></span>${rest?`<span>${t('sRest')} <b>${rest} ${t('sSec')}</b></span>`:''}`;
  const L=lang==='zh'?0:1;let al='';
  if(P.pain.length&&P.sev==='2')al+=`<div class="note n-red">${t('painStop',{j:esc(P.pain.map(j=>t('j_'+j)).join(SEP()))})}</div>`;
  const w=[slots==='cardio'?t('warmCardio'):t('warmBase')].concat(P.pain.map(j=>`${t('j_'+j)}: ${WARM[j][L]}`));
  al+=`<div class="note n-warm"><b>${t('warm')}</b><span class="tent">${t('tent')}</span>　${w.map(esc).join(lang==='zh'?'；':'; ')}</div>`;
  if(slots==='cardio'||plan.some(s=>s.g==='cardio'))al+=`<div class="note n-ok">${t('cardioNote')}</div>`;
  if(P.mode==='busy')al+=`<div class="note n-ok">${t('busyNote')}</div>`;
- if(P.mode==='back')al+=`<div class="note n-ok">${t('backNoteM',{w:P.off,p:pct})}<span class="tent">${t('tent')}</span></div>`;
+ if(P.mode==='back')al+=`<div class="note n-ok">${t('backNoteM')}</div>`;
  if(Array.isArray(slots)&&!slots.length)al+=`<div class="note n-red">${t('noParts')}</div>`;
  $('#alerts').innerHTML=al;
  $('#list').innerHTML=plan.map((s,i)=>{
   if(!s.ex)return `<div class="ex"><div class="th">${i+1}</div><div><div class="nm">${t('pt_'+s.g)} · ${t('pa_'+s.p)}: ${t('noEx')}</div><div class="meta">${t('noExWhy')}</div></div></div>`;
   const e=s.ex,rs=reqSet(e);
   const ad=rs&&rs.a?`<span class="adapt">${esc(e.eqRaw?t('adapt',{o:tr(DEQ,e.eqRaw),n:eqText(e)}):t('adapt2',{n:eqText(e)}))}</span>`:'';
-  const alt=openAlt===s.key?`<div class="alt"><b>${esc(t('altTitle',{n:exName(e),p:t('pa_'+s.p)}))}</b>${s.alts.length?s.alts.map(a=>`<button class="opt" data-swap="${esc(s.key)}" data-id="${esc(a.id)}"><span>${esc(exName(a))}<br><span class="small">${esc(eqText(a))} · ${esc(a.mu.map(m=>tr(MU,m)).join(', '))}</span></span><span class="star">★ ${a.sc.toFixed(1)} <span class="small">${a.v} ${t('votes')}</span></span></button>`).join('')+`<p class="small">${t('demoScore')}</p>`:`<p class="small">${t('noAlt')}</p>`}</div>`:'';
+  const alt=openAlt===s.key?`<div class="alt"><b>${esc(t('altTitle',{n:exName(e),p:t('pa_'+s.p)}))}</b>${s.alts.length?s.alts.map(a=>`<button class="opt" data-swap="${esc(s.key)}" data-id="${esc(a.id)}"><span>${esc(exName(a))}<br><span class="small">${esc(eqText(a))} · ${esc(a.mu.map(m=>tr(MU,m)).join(', '))}</span></span></button>`).join(''):`<p class="small">${t('noAlt')}</p>`}</div>`:'';
   const big=s.min!=null?`${s.min}<span style="font-size:20px"> ${t('sMin')}</span><small>${s.i==='int'?esc(t('iInt',{r:s.r})):t(s.i==='easy'?'iEasy':'iMod')}</small>`:`${s.sets}×${s.reps}<small>${s.fail?t('nearFail'):t(s.hold?'hold':'setsReps')}</small>`;
   return `<div class="ex new"><button class="th" data-info="${esc(e.id)}" aria-label="${esc(t('bInfo'))}">${thumb(e)||i+1}</button>
   <div><div class="nm">${i+1}. ${esc(exName(e))}</div>${exSub(e)?`<div class="small">${esc(exSub(e))}</div>`:''}<div class="meta">${t('pt_'+s.g)} · ${t('pa_'+s.p)} · ${esc(eqText(e))}</div>${ad}</div>
@@ -594,7 +585,7 @@ $('#short').onclick=()=>{shortMode=!shortMode;generate()};
 $('#reset').onclick=()=>{chosen={};blocked=[];openAlt=null;store.set('chosen3',{});store.set('blocked3',[]);generate()};
 $('#loc').onchange=()=>{P.loc=$('#loc').value;drawEq();readForm();generate()};
 $('#goal').addEventListener('change',()=>{readForm();if(P.goal==='hyp'&&!P.parts.length){P.parts=['full'];drawForm()}drawEq();generate()});
-['time','sev','mode','off','cstyle'].forEach(id=>$('#'+id).addEventListener('change',()=>{readForm();drawEq();generate()}));
+['time','sev','mode','cstyle'].forEach(id=>$('#'+id).addEventListener('change',()=>{readForm();drawEq();generate()}));
 $('#parts').addEventListener('change',ev=>{const v=ev.target.value;if(v==='full'&&ev.target.checked)document.querySelectorAll('input[name=part]').forEach(i=>{if(i.value!=='full')i.checked=false});else if(v!=='full'&&ev.target.checked)document.querySelector('input[name=part][value=full]').checked=false;readForm();drawEq();generate()});
 document.querySelectorAll('[data-preset]').forEach(b=>b.onclick=()=>{P.parts=[...PRESET[b.dataset.preset]];store.set('profile3',P);drawForm();generate()});
 $('#eq').addEventListener('change',ev=>{const x=ev.target;if(x.name==='eq')document.querySelectorAll('input[name=eq]').forEach(i=>{if(i.value===x.value)i.checked=x.checked});readForm();generate()});
@@ -646,12 +637,6 @@ const RULES=[{re:/不用暖身|暖身沒用|不暖身|no need to warm|warm-?ups?
  {re:/越多越好|吃越多|more protein.*(better|faster)|the more protein/i,v:'warn',k:'rPro'},
  {re:/痛.*(繼續|硬練|撐)|痛才有效|train through (the )?pain|no pain,? no gain/i,v:'no',k:'rPain'},
  {re:/每天.*同一|天天練同|same muscle every day/i,v:'warn',k:'rDaily'}];
-const REPS=([
- {ty:0,tx:['臥推架被占改做啞鈴臥推，胸一樣有練到','Bench taken, switched to dumbbell bench press — chest still worked'],k:12,exp:1,days:3},
- {ty:1,tx:['肩膀卡卡時換啞鈴地板臥推比較舒服','When my shoulder feels stiff, dumbbell floor press is more comfortable'],k:5,exp:2,days:10},
- {ty:4,tx:['暖身沒用，直接上大重量比較有效率','Warm-ups are useless, going heavy right away is more efficient'],k:3,exp:0,days:5},
- {ty:4,tx:['蛋白質吃越多肌肉長越快','The more protein you eat, the faster you grow'],k:7,exp:0,days:20},
- {ty:3,tx:['沒有單槓可以用穩固的桌子做反式划船','No pull-up bar? Do inverted rows under a sturdy table'],k:6,exp:2,days:40}]);
 const repText=r=>Array.isArray(r.tx)?r.tx[lang==='zh'?0:1]:r.tx;
 function judge(r){const s=Array.isArray(r.tx)?r.tx.join(' '):r.tx;const hit=RULES.find(x=>x.re.test(s));const g=hit?hit.v:'ok',agree=r.k>=3,fresh=r.days<=60,ex=r.exp>=1;
  const v=g==='no'?'no':(g==='warn'||!agree)?'warn':'ok';
@@ -667,7 +652,7 @@ function drawReps(){
  const sh=SH.map(r=>({...r,k:1+AG.filter(a=>a.rid===r.id).length,days:Math.floor((now-r.t)/864e5)}));
  const loc=myReps.map(r=>({...r,local:true,k:1,days:Math.floor((now-r.t)/864e5)}));
  $('#reps').innerHTML=sh.map(r=>repHtml(r,true)).join('')+loc.map(r=>repHtml(r,false)).join('')||`<p class="small">${dbState==='loading'?'':t('sharedEmpty')}</p>`;
- $('#demoReps').innerHTML=REPS.map(r=>repHtml(r,false)).join('')}
+}
 $('#reps').addEventListener('click',async ev=>{const b=ev.target.closest('[data-agree]');if(!b||!DB||!UID)return;b.disabled=true;
  try{await DB.collection('agrees').doc(b.dataset.agree+'~'+UID).set({rid:b.dataset.agree,uid:UID,t:Date.now()})}catch(e){canWrite=false;$('#dbNote').insertAdjacentHTML('beforeend',`<div class="note n-red">${t('noWrite')}</div>`)}});
 $('#rSend').onclick=async()=>{const tx=$('#rText').value.trim();if(!tx)return;const doc={ty:+$('#rType').value,tx:tx.slice(0,200),exp:+$('#rExp').value,t:Date.now()};$('#rSend').disabled=true;
@@ -681,9 +666,7 @@ $('#rSend').onclick=async()=>{const tx=$('#rText').value.trim();if(!tx)return;co
  try{db.collection('reports').orderBy('t','desc').limit(200).onSnapshot(s=>{SH=s.docs.map(d=>cleanRep(d.id,d.data())).filter(Boolean);if(!s.metadata.fromCache){clearTimeout(timer);dbState='on'}drawReps()},fail);
   db.collection('agrees').limit(1000).onSnapshot(s=>{AG=s.docs.map(d=>d.data()).filter(a=>a&&typeof a.rid==='string');drawReps()},()=>{});}catch(e){fail()}})();
 function drawPlan(){$('#busyT').innerHTML=FULL.slice(0,4).map(([g,p])=>{const c=cands(g,p)[0];return `<tr><td data-l="${t('pattern')}">${t('pt_'+g)} · ${t('pa_'+p)}</td><td data-l="${t('exercise')}">${c?esc(exName(c)):'—'}</td><td data-l="${t('dose')}">${t('doseV')}</td></tr>`}).join('');
- const f=backF(+$('#off2').value||1),s=P.goal==='hea'?2:3;
- $('#weeks').innerHTML=[0,1,2,3].map(i=>`<div class="wk"><div class="small">${t('week',{i:i+1})}</div><div class="num">${Math.min(100,Math.round((f+i*0.1)*100))}%</div><div class="small">${t('wkLoad',{s:i<2?Math.max(1,s-1):s})}</div></div>`).join('')}
-$('#off2').oninput=drawPlan;
+}
 const drawPro=()=>{const kg=+$('#kg').value||0;$('#pro').textContent=kg?`${Math.round(kg*1.4)}–${Math.round(kg*2)}`:'—';store.set('kg',kg)};
 $('#kg').value=store.get('kg',70);$('#kg').oninput=drawPro;
 
