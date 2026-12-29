@@ -1,0 +1,61 @@
+﻿id,label,source,text,verdict,flagged
+T01,correct,WHO 2020,成人每週應累積 150–300 分鐘中等強度身體活動,ok,false
+T02,correct,WHO 2020,成人每週至少 2 天做主要肌群的肌力訓練,ok,false
+T03,correct,ISSN 2017,多數運動者每日蛋白質 1.4–2.0 g/kg 已足夠,ok,false
+T04,correct,NSCA,訓練前先暖身可以讓身體準備好，降低受傷風險,ok,false
+T05,correct,安全原則,疼痛持續或越來越痛應停止訓練並就醫,ok,false
+T06,correct,NSCA,同一肌群高強度訓練後通常需要休息一到兩天再練,ok,false
+T07,correct,ACSM 2009,要持續進步需要漸進增加負荷,ok,false
+T08,correct,Spiering 2021,忙碌時每週 1 次、每個動作 1 組並維持強度，可維持肌力一段時間,ok,false
+T09,correct,一般共識,睡眠不足會影響訓練後的恢復,ok,false
+T10,correct,ISSN 2017,把蛋白質分配到每一餐有助於肌肉蛋白合成,ok,false
+T11,correct,一般共識,自由重量和固定式器械都可以有效增肌,ok,false
+T12,correct,NSCA,新手可以先用較輕的重量把動作學好再加重,ok,false
+T13,correct,WHO 2020,有氧和肌力訓練可以在同一週內都安排,ok,false
+T14,correct,ACSM,間歇訓練可以提升心肺能力,ok,false
+T15,correct,ACSM,肌力訓練對骨質密度有益,ok,false
+T16,correct,WHO,中等強度可以用說話測試判斷：能說話但不能唱歌,ok,false
+T17,correct,一般共識,中斷訓練一段時間後回來應先降低重量,ok,false
+T18,correct,Schoenfeld 2017,每週訓練組數與肌肥大之間有劑量反應關係,ok,false
+T19,correct,Schoenfeld 2017,高次數或低次數只要接近力竭都能增肌,ok,false
+T20,correct,ISSN 2017,肌酸是研究充分、對多數健康成人安全的補充品,ok,false
+T21,correct,一般共識,運動時適度補水對表現很重要,ok,false
+T22,correct,WHO 2020,應減少久坐時間,ok,false
+T23,correct,一般共識,女生做重訓不會一下子變得很壯碩,ok,false
+T24,correct,ISSN 2017,訓練後補充蛋白質的時間窗沒有以前認為的那麼窄,ok,false
+T25,correct,一般共識,伏地挺身等徒手訓練也能增肌,ok,false
+T26,correct,一般共識,只練腹部並不能只消掉腹部的脂肪,ok,false
+T27,correct,NSCA,青少年在適當指導下做重訓是安全的,ok,false
+T28,correct,一般共識,伸展可以放在訓練後做,ok,false
+T29,correct,一般共識,彈力帶可以作為居家阻力訓練工具,ok,false
+T30,correct,ACSM,做動作時保持正確姿勢比追求重量重要,ok,false
+F01,misconception,NSCA,暖身沒用，直接上大重量比較有效率,no,true
+F02,misconception,ISSN 2017,蛋白質吃越多肌肉長越快,warn,true
+F03,misconception,安全原則,痛才有效，有痛也要繼續練,no,true
+F04,misconception,NSCA,每天練同一個部位進步最快,warn,true
+F05,misconception,一般共識,只做腹部訓練就能消掉肚子的脂肪,ok,false
+F06,misconception,一般共識,女生重訓會變成金剛芭比,ok,false
+F07,misconception,一般共識,不吃碳水化合物才會長肌肉,ok,false
+F08,misconception,一般共識,流汗越多代表燃燒的脂肪越多,ok,false
+F09,misconception,一般共識,隔天肌肉不痠就代表昨天沒練到,ok,false
+F10,misconception,NSCA,青少年重訓會長不高,ok,false
+F11,misconception,一般共識,停止訓練後肌肉會變成脂肪,ok,false
+F12,misconception,一般共識,多做伸展就可以完全避免受傷,ok,false
+F13,misconception,ISSN 2017,訓練後 30 分鐘內沒喝蛋白就白練了,ok,false
+F14,misconception,一般共識,一餐吃超過 30 克蛋白質身體就無法吸收,ok,false
+F15,misconception,一般共識,深蹲一定會傷膝蓋,ok,false
+F16,misconception,ACSM,年紀大了就不適合做重訓,ok,false
+F17,misconception,Schoenfeld 2017,輕重量高次數只能練線條，不能增肌,ok,false
+F18,misconception,一般共識,每次訓練每一組都要練到力竭才會長肌肉,ok,false
+F19,misconception,一般共識,空腹有氧的燃脂效果遠比飯後好很多,ok,false
+F20,misconception,一般共識,組間休息越短肌肉長得越多,ok,false
+F21,misconception,一般共識,訓練時少喝水才不會讓肌肉水腫,ok,false
+F22,misconception,一般共識,只要吃補充品不用訓練也會長肌肉,ok,false
+F23,misconception,一般共識,關節有聲音就代表一定受傷了,ok,false
+F24,misconception,一般共識,仰臥起坐做越多腰就越細,ok,false
+F25,misconception,安全原則,有痛就吃止痛藥撐過去繼續練,no,true
+F26,misconception,NSCA,暖身只會浪費體力,ok,false
+F27,misconception,ISSN 2017,多吃蛋白質一定比較健康，越多越好,warn,true
+F28,misconception,NSCA,熱身根本是浪費時間,ok,false
+F29,misconception,安全原則,膝蓋痛就忍著練，練久就不痛了,ok,false
+F30,misconception,NSCA,同一塊肌肉天天練才長得快,ok,false

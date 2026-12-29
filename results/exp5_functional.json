@@ -1,0 +1,176 @@
+{
+  "progression": {
+    "n": 8,
+    "pass": 8,
+    "cases": [
+      {
+        "name": "無紀錄 → 提示先記錄",
+        "expectW": null,
+        "gotW": null,
+        "text": "第一次做：記下重量和次數，下次會自動建議",
+        "pass": true
+      },
+      {
+        "name": "槓鈴 12 下（達上限）→ +2.5 kg",
+        "expectW": 42.5,
+        "gotW": 42.5,
+        "text": "上次 40 kg × 12，已達上限 → 今天 42.5 kg",
+        "pass": true
+      },
+      {
+        "name": "槓鈴 10 下（範圍內）→ 同重量多 1 下",
+        "expectW": 40,
+        "gotW": 40,
+        "text": "上次 40 kg × 10 → 今天同重量，多做 1 下（目標 8–12）",
+        "pass": true
+      },
+      {
+        "name": "槓鈴 6 下（低於下限）→ 約 −10%",
+        "expectW": 35,
+        "gotW": 35,
+        "text": "上次只做到 6 下 → 今天降到 35 kg",
+        "pass": true
+      },
+      {
+        "name": "RPE 9 → 維持",
+        "expectW": 40,
+        "gotW": 40,
+        "text": "上次 40 kg 很吃力（RPE ≥ 9）→ 今天維持 40 kg",
+        "pass": true
+      },
+      {
+        "name": "啞鈴 15 下（10–15 上限）→ +2 kg",
+        "expectW": 16,
+        "gotW": 16,
+        "text": "上次 14 kg × 15，已達上限 → 今天 16 kg",
+        "pass": true
+      },
+      {
+        "name": "徒手 15 下 → 多 1 下",
+        "expectW": null,
+        "gotW": null,
+        "text": "上次 15 下 → 今天試 16 下",
+        "pass": true
+      },
+      {
+        "name": "忙碌模式 6–10，10 下 → +2.5 kg",
+        "expectW": 52.5,
+        "gotW": 52.5,
+        "text": "上次 50 kg × 10，已達上限 → 今天 52.5 kg",
+        "pass": true
+      }
+    ]
+  },
+  "equipmentByPart": [
+    {
+      "part": "chest",
+      "sections": 1,
+      "keys": [
+        "barbell",
+        "dumbbell",
+        "bench",
+        "rack",
+        "smith",
+        "cable",
+        "chestpress",
+        "fly",
+        "dipbar",
+        "band"
+      ],
+      "allUsedByPart": true,
+      "gymKeysTotal": 34
+    },
+    {
+      "part": "back",
+      "sections": 1,
+      "keys": [
+        "barbell",
+        "dumbbell",
+        "bench",
+        "rack",
+        "smith",
+        "cable",
+        "latpull",
+        "seatrow",
+        "roman",
+        "pullbar",
+        "dipbar",
+        "band"
+      ],
+      "allUsedByPart": true,
+      "gymKeysTotal": 34
+    },
+    {
+      "part": "legs",
+      "sections": 1,
+      "keys": [
+        "barbell",
+        "dumbbell",
+        "kettlebell",
+        "bench",
+        "rack",
+        "smith",
+        "legpress",
+        "hack",
+        "legext",
+        "legcurl",
+        "calf",
+        "abduct",
+        "band"
+      ],
+      "allUsedByPart": true,
+      "gymKeysTotal": 34
+    },
+    {
+      "part": "forearms",
+      "sections": 1,
+      "keys": [
+        "barbell",
+        "dumbbell",
+        "kettlebell",
+        "ezbar",
+        "plate",
+        "bench",
+        "cable",
+        "pullbar",
+        "wroller"
+      ],
+      "allUsedByPart": true,
+      "gymKeysTotal": 34
+    }
+  ],
+  "myPlanUI": {
+    "n": 7,
+    "pass": 7,
+    "cases": [
+      {
+        "name": "推薦菜單按「＋ 我的菜單」後按鈕變為已加入",
+        "pass": true
+      },
+      {
+        "name": "切到我的菜單後顯示 1 個動作",
+        "pass": true
+      },
+      {
+        "name": "選部位按兩次「＋」後共 3 個動作",
+        "pass": true
+      },
+      {
+        "name": "再按一次取消後剩 2 個動作",
+        "pass": true
+      },
+      {
+        "name": "組數「＋」由 3 變 4",
+        "pass": true
+      },
+      {
+        "name": "次數下拉改成 10–15 後保留",
+        "pass": true
+      },
+      {
+        "name": "重新整理後我的菜單仍在（本機儲存）",
+        "pass": true
+      }
+    ]
+  }
+}

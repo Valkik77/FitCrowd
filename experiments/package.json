@@ -1,0 +1,1 @@
+{"name":"fitcrowd-experiments","private":true,"scripts":{"all":"node exp1_rules.js && node exp2_substitute.js && node exp3_credibility.js && node exp4_exhaustive.js && node exp5_progression.js && python3 make_figures.py"},"dependencies":{"playwright":"^1.49.0"}}

@@ -1,0 +1,90 @@
+{
+  "n": 50,
+  "checks": {
+    "nonEmpty": 47,
+    "equipment": 50,
+    "pain": 50,
+    "timeOK": 50,
+    "noDup": 50,
+    "coverage": 45
+  },
+  "allPass": 45,
+  "emptySlots": 25,
+  "usersWithEmptySlots": 17,
+  "byGoal": {
+    "hyp": 30,
+    "hea": 6,
+    "cardio": 14
+  },
+  "byLoc": {
+    "gym": 32,
+    "home": 12,
+    "out": 6
+  },
+  "failures": [
+    {
+      "u": 1,
+      "goal": "hyp",
+      "loc": "out",
+      "parts": "triceps+forearms",
+      "nEq": 4,
+      "failed": [
+        "coverage"
+      ],
+      "dur": 16,
+      "time": 30
+    },
+    {
+      "u": 12,
+      "goal": "hyp",
+      "loc": "gym",
+      "parts": "chest+back+biceps",
+      "nEq": 21,
+      "failed": [
+        "coverage"
+      ],
+      "dur": 24,
+      "time": 20
+    },
+    {
+      "u": 31,
+      "goal": "hyp",
+      "loc": "out",
+      "parts": "forearms+biceps",
+      "nEq": 4,
+      "failed": [
+        "nonEmpty",
+        "coverage"
+      ],
+      "dur": 8,
+      "time": 45
+    },
+    {
+      "u": 33,
+      "goal": "hyp",
+      "loc": "out",
+      "parts": "biceps",
+      "nEq": 1,
+      "failed": [
+        "nonEmpty",
+        "coverage"
+      ],
+      "dur": 8,
+      "time": 75
+    },
+    {
+      "u": 50,
+      "goal": "hyp",
+      "loc": "out",
+      "parts": "forearms",
+      "nEq": 2,
+      "failed": [
+        "nonEmpty",
+        "coverage"
+      ],
+      "dur": 8,
+      "time": 90
+    }
+  ],
+  "errors": []
+}

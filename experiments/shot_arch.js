@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(process.env.CHROME?{executablePath:process.env.CHROME}:{});const p=await b.newPage({viewport:{width:1100,height:600},deviceScaleFactor:2});
+await p.goto('file://'+require('path').resolve(__dirname,'../docs/architecture.html'));const h=await p.evaluate(()=>document.body.scrollHeight);await p.setViewportSize({width:1100,height:h});await p.screenshot({path:'../results/figures/fig_architecture.png'});await b.close()})();

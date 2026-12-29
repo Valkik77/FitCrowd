@@ -1,0 +1,2357 @@
+{
+  "gym": {
+    "cases": 113,
+    "withSubstitute": 112,
+    "noSubstitute": [
+      "Leg_Extensions"
+    ],
+    "precisionAt3": {
+      "system": 0.8690476190476192,
+      "sameBodyPartRandom": 0.6696428571428571,
+      "random": 0.08333333333333333
+    },
+    "hitRate": 0.9017857142857143,
+    "byPart": {
+      "chest": {
+        "n": 16,
+        "system": 0.9375,
+        "b1": 0.8749999999999999
+      },
+      "back": {
+        "n": 14,
+        "system": 1,
+        "b1": 0.4047619047619047
+      },
+      "legs": {
+        "n": 27,
+        "system": 0.6419753086419752,
+        "b1": 0.25925925925925924
+      },
+      "shoulders": {
+        "n": 14,
+        "system": 1,
+        "b1": 1
+      },
+      "biceps": {
+        "n": 7,
+        "system": 1,
+        "b1": 1
+      },
+      "triceps": {
+        "n": 11,
+        "system": 1,
+        "b1": 1
+      },
+      "core": {
+        "n": 9,
+        "system": 1,
+        "b1": 1
+      },
+      "forearms": {
+        "n": 14,
+        "system": 0.7142857142857143,
+        "b1": 0.5238095238095238
+      }
+    },
+    "detail": [
+      {
+        "id": "Barbell_Bench_Press_-_Medium_Grip",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press",
+          "Machine_Bench_Press"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Bench_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Incline_Dumbbell_Press",
+          "Machine_Bench_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Incline_Dumbbell_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Machine_Bench_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Machine_Bench_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Leverage_Chest_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Smith_Machine_Bench_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Cable_Chest_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Floor_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Pushups",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Incline_Push-Up",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Decline_Push-Up",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Bench_Press_-_With_Bands",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Dips_-_Chest_Version",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Barbell_Bench_Press_-_Medium_Grip",
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.6666666666666666,
+        "hit": true
+      },
+      {
+        "id": "Butterfly",
+        "g": "chest",
+        "p": "fly",
+        "sys": [
+          "Cable_Crossover",
+          "Dumbbell_Flyes"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Cable_Crossover",
+        "g": "chest",
+        "p": "fly",
+        "sys": [
+          "Butterfly",
+          "Dumbbell_Flyes"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Flyes",
+        "g": "chest",
+        "p": "fly",
+        "sys": [
+          "Butterfly",
+          "Cable_Crossover"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Pullups",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Chin-Up",
+          "Wide-Grip_Lat_Pulldown",
+          "Close-Grip_Front_Lat_Pulldown"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Chin-Up",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Pullups",
+          "Wide-Grip_Lat_Pulldown",
+          "Close-Grip_Front_Lat_Pulldown"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Wide-Grip_Lat_Pulldown",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Pullups",
+          "Chin-Up",
+          "Close-Grip_Front_Lat_Pulldown"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Close-Grip_Front_Lat_Pulldown",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Pullups",
+          "Chin-Up",
+          "Wide-Grip_Lat_Pulldown"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Band_Assisted_Pull-Up",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Pullups",
+          "Chin-Up",
+          "Wide-Grip_Lat_Pulldown"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Straight-Arm_Pulldown",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Pullups",
+          "Chin-Up",
+          "Wide-Grip_Lat_Pulldown"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Bent_Over_Barbell_Row",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "T-Bar_Row_with_Handle",
+          "One-Arm_Dumbbell_Row",
+          "Seated_Cable_Rows"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "T-Bar_Row_with_Handle",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "Bent_Over_Barbell_Row",
+          "One-Arm_Dumbbell_Row",
+          "Seated_Cable_Rows"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "One-Arm_Dumbbell_Row",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "Bent_Over_Barbell_Row",
+          "T-Bar_Row_with_Handle",
+          "Seated_Cable_Rows"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Seated_Cable_Rows",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "Bent_Over_Barbell_Row",
+          "T-Bar_Row_with_Handle",
+          "One-Arm_Dumbbell_Row"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Smith_Machine_Bent_Over_Row",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "Bent_Over_Barbell_Row",
+          "T-Bar_Row_with_Handle",
+          "One-Arm_Dumbbell_Row"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Inverted_Row",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "Bent_Over_Barbell_Row",
+          "T-Bar_Row_with_Handle",
+          "One-Arm_Dumbbell_Row"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Hyperextensions_Back_Extensions",
+        "g": "back",
+        "p": "lower",
+        "sys": [
+          "Superman"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Superman",
+        "g": "back",
+        "p": "lower",
+        "sys": [
+          "Hyperextensions_Back_Extensions"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Barbell_Squat",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Smith_Machine_Squat",
+          "Leg_Press",
+          "Hack_Squat"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0.6666666666666666,
+        "hit": true
+      },
+      {
+        "id": "Smith_Machine_Squat",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Barbell_Squat",
+          "Leg_Press",
+          "Hack_Squat"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Leg_Press",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Barbell_Squat",
+          "Smith_Machine_Squat",
+          "Hack_Squat"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Hack_Squat",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Barbell_Squat",
+          "Smith_Machine_Squat",
+          "Leg_Press"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Goblet_Squat",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Barbell_Squat",
+          "Smith_Machine_Squat",
+          "Leg_Press"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Squats_-_With_Bands",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Barbell_Squat",
+          "Smith_Machine_Squat",
+          "Leg_Press"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Bodyweight_Squat",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Barbell_Squat",
+          "Smith_Machine_Squat",
+          "Leg_Press"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Romanian_Deadlift",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Barbell_Deadlift",
+          "Stiff-Legged_Dumbbell_Deadlift",
+          "Barbell_Hip_Thrust"
+        ],
+        "pSys": 0.3333333333333333,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Barbell_Deadlift",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Romanian_Deadlift",
+          "Stiff-Legged_Dumbbell_Deadlift",
+          "Barbell_Hip_Thrust"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Stiff-Legged_Dumbbell_Deadlift",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Romanian_Deadlift",
+          "Barbell_Deadlift",
+          "Barbell_Hip_Thrust"
+        ],
+        "pSys": 0.3333333333333333,
+        "pB1": 0,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Barbell_Hip_Thrust",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Romanian_Deadlift",
+          "Barbell_Deadlift",
+          "Stiff-Legged_Dumbbell_Deadlift"
+        ],
+        "pSys": 0,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "One-Arm_Kettlebell_Swings",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Romanian_Deadlift",
+          "Barbell_Deadlift",
+          "Stiff-Legged_Dumbbell_Deadlift"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Butt_Lift_Bridge",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Romanian_Deadlift",
+          "Barbell_Deadlift",
+          "Stiff-Legged_Dumbbell_Deadlift"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Single_Leg_Glute_Bridge",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Romanian_Deadlift",
+          "Barbell_Deadlift",
+          "Stiff-Legged_Dumbbell_Deadlift"
+        ],
+        "pSys": 0,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Dumbbell_Lunges",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Split_Squat_with_Dumbbells",
+          "Dumbbell_Step_Ups",
+          "Step-up_with_Knee_Raise"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Split_Squat_with_Dumbbells",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Dumbbell_Step_Ups",
+          "Step-up_with_Knee_Raise"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Step_Ups",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Split_Squat_with_Dumbbells",
+          "Step-up_with_Knee_Raise"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Step-up_with_Knee_Raise",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Split_Squat_with_Dumbbells",
+          "Dumbbell_Step_Ups"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0.6666666666666666,
+        "hit": false
+      },
+      {
+        "id": "Bodyweight_Walking_Lunge",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Split_Squat_with_Dumbbells",
+          "Dumbbell_Step_Ups"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Lying_Leg_Curls",
+        "g": "legs",
+        "p": "kneeflex",
+        "sys": [
+          "Seated_Leg_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Seated_Leg_Curl",
+        "g": "legs",
+        "p": "kneeflex",
+        "sys": [
+          "Lying_Leg_Curls"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Leg_Extensions",
+        "g": "legs",
+        "p": "kneeext",
+        "sys": [],
+        "noSub": true
+      },
+      {
+        "id": "Standing_Calf_Raises",
+        "g": "legs",
+        "p": "calf",
+        "sys": [
+          "Seated_Calf_Raise",
+          "Calf_Press_On_The_Leg_Press_Machine",
+          "Calf_Raises_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Seated_Calf_Raise",
+        "g": "legs",
+        "p": "calf",
+        "sys": [
+          "Standing_Calf_Raises",
+          "Calf_Press_On_The_Leg_Press_Machine",
+          "Calf_Raises_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Calf_Press_On_The_Leg_Press_Machine",
+        "g": "legs",
+        "p": "calf",
+        "sys": [
+          "Standing_Calf_Raises",
+          "Seated_Calf_Raise",
+          "Calf_Raises_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Calf_Raises_-_With_Bands",
+        "g": "legs",
+        "p": "calf",
+        "sys": [
+          "Standing_Calf_Raises",
+          "Seated_Calf_Raise",
+          "Calf_Press_On_The_Leg_Press_Machine"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Thigh_Abductor",
+        "g": "legs",
+        "p": "hip",
+        "sys": [
+          "Thigh_Adductor"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Thigh_Adductor",
+        "g": "legs",
+        "p": "hip",
+        "sys": [
+          "Thigh_Abductor"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Standing_Military_Press",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Shoulder_Press",
+          "Machine_Shoulder_Military_Press",
+          "Leverage_Shoulder_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Shoulder_Press",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Standing_Military_Press",
+          "Machine_Shoulder_Military_Press",
+          "Leverage_Shoulder_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Machine_Shoulder_Military_Press",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Standing_Military_Press",
+          "Dumbbell_Shoulder_Press",
+          "Leverage_Shoulder_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Leverage_Shoulder_Press",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Standing_Military_Press",
+          "Dumbbell_Shoulder_Press",
+          "Machine_Shoulder_Military_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Smith_Machine_Overhead_Shoulder_Press",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Standing_Military_Press",
+          "Dumbbell_Shoulder_Press",
+          "Machine_Shoulder_Military_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Two-Arm_Kettlebell_Military_Press",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Standing_Military_Press",
+          "Dumbbell_Shoulder_Press",
+          "Machine_Shoulder_Military_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Shoulder_Press_-_With_Bands",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Standing_Military_Press",
+          "Dumbbell_Shoulder_Press",
+          "Machine_Shoulder_Military_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Side_Lateral_Raise",
+        "g": "shoulders",
+        "p": "lateral",
+        "sys": [
+          "Cable_Seated_Lateral_Raise",
+          "Lateral_Raise_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Cable_Seated_Lateral_Raise",
+        "g": "shoulders",
+        "p": "lateral",
+        "sys": [
+          "Side_Lateral_Raise",
+          "Lateral_Raise_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Lateral_Raise_-_With_Bands",
+        "g": "shoulders",
+        "p": "lateral",
+        "sys": [
+          "Side_Lateral_Raise",
+          "Cable_Seated_Lateral_Raise"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Reverse_Machine_Flyes",
+        "g": "shoulders",
+        "p": "rear",
+        "sys": [
+          "Face_Pull",
+          "Reverse_Flyes",
+          "Band_Pull_Apart"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Face_Pull",
+        "g": "shoulders",
+        "p": "rear",
+        "sys": [
+          "Reverse_Machine_Flyes",
+          "Reverse_Flyes",
+          "Band_Pull_Apart"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Reverse_Flyes",
+        "g": "shoulders",
+        "p": "rear",
+        "sys": [
+          "Reverse_Machine_Flyes",
+          "Face_Pull",
+          "Band_Pull_Apart"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Band_Pull_Apart",
+        "g": "shoulders",
+        "p": "rear",
+        "sys": [
+          "Reverse_Machine_Flyes",
+          "Face_Pull",
+          "Reverse_Flyes"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Barbell_Curl",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "EZ-Bar_Curl",
+          "Dumbbell_Bicep_Curl",
+          "Hammer_Curls"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "EZ-Bar_Curl",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Barbell_Curl",
+          "Dumbbell_Bicep_Curl",
+          "Hammer_Curls"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Bicep_Curl",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Barbell_Curl",
+          "EZ-Bar_Curl",
+          "Hammer_Curls"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Hammer_Curls",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Barbell_Curl",
+          "EZ-Bar_Curl",
+          "Dumbbell_Bicep_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Concentration_Curls",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Barbell_Curl",
+          "EZ-Bar_Curl",
+          "Dumbbell_Bicep_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Standing_Biceps_Cable_Curl",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Barbell_Curl",
+          "EZ-Bar_Curl",
+          "Dumbbell_Bicep_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Machine_Bicep_Curl",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Barbell_Curl",
+          "EZ-Bar_Curl",
+          "Dumbbell_Bicep_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Triceps_Pushdown_-_Rope_Attachment",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher",
+          "Close-Grip_Barbell_Bench_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Triceps_Pushdown",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "EZ-Bar_Skullcrusher",
+          "Close-Grip_Barbell_Bench_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "EZ-Bar_Skullcrusher",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "Close-Grip_Barbell_Bench_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Close-Grip_Barbell_Bench_Press",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Machine_Triceps_Extension",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Standing_Dumbbell_Triceps_Extension",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Tricep_Dumbbell_Kickback",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Bench_Dips",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Dips_-_Triceps_Version",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Standing_Towel_Triceps_Extension",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Push-Ups_-_Close_Triceps_Position",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Triceps_Pushdown_-_Rope_Attachment",
+          "Triceps_Pushdown",
+          "EZ-Bar_Skullcrusher"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Plank",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Dead_Bug",
+          "Side_Bridge",
+          "Crunches"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dead_Bug",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Side_Bridge",
+          "Crunches"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Side_Bridge",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Crunches"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Crunches",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Air_Bike",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Hanging_Leg_Raise",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Cable_Crunch",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Pallof_Press",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Ab_Roller",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "g": "forearms",
+        "p": "wflex",
+        "sys": [
+          "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+          "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+        "g": "forearms",
+        "p": "wflex",
+        "sys": [
+          "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+        "g": "forearms",
+        "p": "wflex",
+        "sys": [
+          "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+          "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl",
+        "g": "forearms",
+        "p": "wflex",
+        "sys": [
+          "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+          "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+          "Palms-Down_Wrist_Curl_Over_A_Bench",
+          "Reverse_Barbell_Curl"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Palms-Down_Wrist_Curl_Over_A_Bench",
+          "Reverse_Barbell_Curl"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+          "Reverse_Barbell_Curl"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Reverse_Barbell_Curl",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+          "Palms-Down_Wrist_Curl_Over_A_Bench"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Standing_Dumbbell_Reverse_Curl",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+          "Palms-Down_Wrist_Curl_Over_A_Bench"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Farmers_Walk",
+        "g": "forearms",
+        "p": "grip",
+        "sys": [
+          "Wrist_Roller",
+          "Plate_Pinch",
+          "Standing_Olympic_Plate_Hand_Squeeze"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Wrist_Roller",
+        "g": "forearms",
+        "p": "grip",
+        "sys": [
+          "Farmers_Walk",
+          "Plate_Pinch",
+          "Standing_Olympic_Plate_Hand_Squeeze"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Plate_Pinch",
+        "g": "forearms",
+        "p": "grip",
+        "sys": [
+          "Farmers_Walk",
+          "Wrist_Roller",
+          "Standing_Olympic_Plate_Hand_Squeeze"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Standing_Olympic_Plate_Hand_Squeeze",
+        "g": "forearms",
+        "p": "grip",
+        "sys": [
+          "Farmers_Walk",
+          "Wrist_Roller",
+          "Plate_Pinch"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "One_Handed_Hang",
+        "g": "forearms",
+        "p": "grip",
+        "sys": [
+          "Farmers_Walk",
+          "Wrist_Roller",
+          "Plate_Pinch"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      }
+    ]
+  },
+  "home": {
+    "cases": 53,
+    "withSubstitute": 50,
+    "noSubstitute": [
+      "Dumbbell_Flyes",
+      "Superman",
+      "Calf_Raises_-_With_Bands"
+    ],
+    "precisionAt3": {
+      "system": 0.78,
+      "sameBodyPartRandom": 0.72,
+      "random": 0.09333333333333332
+    },
+    "hitRate": 0.88,
+    "byPart": {
+      "chest": {
+        "n": 7,
+        "system": 0.5714285714285714,
+        "b1": 0.8095238095238094
+      },
+      "back": {
+        "n": 5,
+        "system": 1,
+        "b1": 0.3333333333333333
+      },
+      "legs": {
+        "n": 11,
+        "system": 0.6363636363636365,
+        "b1": 0.4848484848484848
+      },
+      "shoulders": {
+        "n": 6,
+        "system": 1,
+        "b1": 1
+      },
+      "biceps": {
+        "n": 3,
+        "system": 1,
+        "b1": 1
+      },
+      "triceps": {
+        "n": 5,
+        "system": 1,
+        "b1": 1
+      },
+      "core": {
+        "n": 6,
+        "system": 1,
+        "b1": 1
+      },
+      "forearms": {
+        "n": 7,
+        "system": 0.42857142857142855,
+        "b1": 0.47619047619047616
+      }
+    },
+    "detail": [
+      {
+        "id": "Dumbbell_Bench_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Incline_Dumbbell_Press",
+          "Dumbbell_Floor_Press",
+          "Pushups"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Incline_Dumbbell_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Bench_Press",
+          "Dumbbell_Floor_Press",
+          "Pushups"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Floor_Press",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press",
+          "Pushups"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Pushups",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press",
+          "Dumbbell_Floor_Press"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Incline_Push-Up",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press",
+          "Dumbbell_Floor_Press"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Decline_Push-Up",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press",
+          "Dumbbell_Floor_Press"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Bench_Press_-_With_Bands",
+        "g": "chest",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Bench_Press",
+          "Incline_Dumbbell_Press",
+          "Dumbbell_Floor_Press"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Flyes",
+        "g": "chest",
+        "p": "fly",
+        "sys": [],
+        "noSub": true
+      },
+      {
+        "id": "Pullups",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Chin-Up",
+          "Band_Assisted_Pull-Up"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Chin-Up",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Pullups",
+          "Band_Assisted_Pull-Up"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Band_Assisted_Pull-Up",
+        "g": "back",
+        "p": "vpull",
+        "sys": [
+          "Pullups",
+          "Chin-Up"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "One-Arm_Dumbbell_Row",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "Inverted_Row"
+        ],
+        "pSys": 1,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Inverted_Row",
+        "g": "back",
+        "p": "row",
+        "sys": [
+          "One-Arm_Dumbbell_Row"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Superman",
+        "g": "back",
+        "p": "lower",
+        "sys": [],
+        "noSub": true
+      },
+      {
+        "id": "Goblet_Squat",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Squats_-_With_Bands",
+          "Bodyweight_Squat"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Squats_-_With_Bands",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Goblet_Squat",
+          "Bodyweight_Squat"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Bodyweight_Squat",
+        "g": "legs",
+        "p": "squat",
+        "sys": [
+          "Goblet_Squat",
+          "Squats_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Stiff-Legged_Dumbbell_Deadlift",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Butt_Lift_Bridge",
+          "Single_Leg_Glute_Bridge"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Butt_Lift_Bridge",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Stiff-Legged_Dumbbell_Deadlift",
+          "Single_Leg_Glute_Bridge"
+        ],
+        "pSys": 0.5,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Single_Leg_Glute_Bridge",
+        "g": "legs",
+        "p": "hinge",
+        "sys": [
+          "Stiff-Legged_Dumbbell_Deadlift",
+          "Butt_Lift_Bridge"
+        ],
+        "pSys": 0.5,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Lunges",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Split_Squat_with_Dumbbells",
+          "Dumbbell_Step_Ups",
+          "Step-up_with_Knee_Raise"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Split_Squat_with_Dumbbells",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Dumbbell_Step_Ups",
+          "Step-up_with_Knee_Raise"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Step_Ups",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Split_Squat_with_Dumbbells",
+          "Step-up_with_Knee_Raise"
+        ],
+        "pSys": 0.6666666666666666,
+        "pB1": 0.6666666666666666,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Step-up_with_Knee_Raise",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Split_Squat_with_Dumbbells",
+          "Dumbbell_Step_Ups"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Bodyweight_Walking_Lunge",
+        "g": "legs",
+        "p": "single",
+        "sys": [
+          "Dumbbell_Lunges",
+          "Split_Squat_with_Dumbbells",
+          "Dumbbell_Step_Ups"
+        ],
+        "pSys": 1,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Calf_Raises_-_With_Bands",
+        "g": "legs",
+        "p": "calf",
+        "sys": [],
+        "noSub": true
+      },
+      {
+        "id": "Dumbbell_Shoulder_Press",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Shoulder_Press_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Shoulder_Press_-_With_Bands",
+        "g": "shoulders",
+        "p": "press",
+        "sys": [
+          "Dumbbell_Shoulder_Press"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Side_Lateral_Raise",
+        "g": "shoulders",
+        "p": "lateral",
+        "sys": [
+          "Lateral_Raise_-_With_Bands"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Lateral_Raise_-_With_Bands",
+        "g": "shoulders",
+        "p": "lateral",
+        "sys": [
+          "Side_Lateral_Raise"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Reverse_Flyes",
+        "g": "shoulders",
+        "p": "rear",
+        "sys": [
+          "Band_Pull_Apart"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Band_Pull_Apart",
+        "g": "shoulders",
+        "p": "rear",
+        "sys": [
+          "Reverse_Flyes"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dumbbell_Bicep_Curl",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Hammer_Curls",
+          "Concentration_Curls"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Hammer_Curls",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Dumbbell_Bicep_Curl",
+          "Concentration_Curls"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Concentration_Curls",
+        "g": "biceps",
+        "p": "curl",
+        "sys": [
+          "Dumbbell_Bicep_Curl",
+          "Hammer_Curls"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Standing_Dumbbell_Triceps_Extension",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Tricep_Dumbbell_Kickback",
+          "Bench_Dips",
+          "Standing_Towel_Triceps_Extension"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Tricep_Dumbbell_Kickback",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Standing_Dumbbell_Triceps_Extension",
+          "Bench_Dips",
+          "Standing_Towel_Triceps_Extension"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Bench_Dips",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Standing_Dumbbell_Triceps_Extension",
+          "Tricep_Dumbbell_Kickback",
+          "Standing_Towel_Triceps_Extension"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Standing_Towel_Triceps_Extension",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Standing_Dumbbell_Triceps_Extension",
+          "Tricep_Dumbbell_Kickback",
+          "Bench_Dips"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Push-Ups_-_Close_Triceps_Position",
+        "g": "triceps",
+        "p": "ext",
+        "sys": [
+          "Standing_Dumbbell_Triceps_Extension",
+          "Tricep_Dumbbell_Kickback",
+          "Bench_Dips"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Plank",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Dead_Bug",
+          "Side_Bridge",
+          "Crunches"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Dead_Bug",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Side_Bridge",
+          "Crunches"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Side_Bridge",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Crunches"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Crunches",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Air_Bike",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Hanging_Leg_Raise",
+        "g": "core",
+        "p": "core",
+        "sys": [
+          "Plank",
+          "Dead_Bug",
+          "Side_Bridge"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "g": "forearms",
+        "p": "wflex",
+        "sys": [
+          "Seated_Dumbbell_Palms-Up_Wrist_Curl"
+        ],
+        "pSys": 1,
+        "pB1": 0.3333333333333333,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+        "g": "forearms",
+        "p": "wflex",
+        "sys": [
+          "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench"
+        ],
+        "pSys": 1,
+        "pB1": 1,
+        "pB2": 0.3333333333333333,
+        "hit": true
+      },
+      {
+        "id": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+          "Standing_Dumbbell_Reverse_Curl"
+        ],
+        "pSys": 0.5,
+        "pB1": 1,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Standing_Dumbbell_Reverse_Curl"
+        ],
+        "pSys": 0.5,
+        "pB1": 0.3333333333333333,
+        "pB2": 0,
+        "hit": true
+      },
+      {
+        "id": "Standing_Dumbbell_Reverse_Curl",
+        "g": "forearms",
+        "p": "wext",
+        "sys": [
+          "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+          "Seated_Dumbbell_Palms-Down_Wrist_Curl"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      },
+      {
+        "id": "Farmers_Walk",
+        "g": "forearms",
+        "p": "grip",
+        "sys": [
+          "One_Handed_Hang"
+        ],
+        "pSys": 0,
+        "pB1": 0.6666666666666666,
+        "pB2": 0.3333333333333333,
+        "hit": false
+      },
+      {
+        "id": "One_Handed_Hang",
+        "g": "forearms",
+        "p": "grip",
+        "sys": [
+          "Farmers_Walk"
+        ],
+        "pSys": 0,
+        "pB1": 0,
+        "pB2": 0,
+        "hit": false
+      }
+    ]
+  }
+}

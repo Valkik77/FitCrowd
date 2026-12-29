@@ -1,0 +1,131 @@
+{
+  "combinations": 6336,
+  "violations": {
+    "equipment": 0,
+    "pain": 0,
+    "duplicate": 0,
+    "overTime": 0
+  },
+  "examples": [],
+  "emptyPlansByLevel": {
+    "none": {
+      "gym": {
+        "plans": 704,
+        "empty": 272
+      },
+      "home": {
+        "plans": 704,
+        "empty": 272
+      },
+      "out": {
+        "plans": 704,
+        "empty": 272
+      }
+    },
+    "typical": {
+      "gym": {
+        "plans": 704,
+        "empty": 0
+      },
+      "home": {
+        "plans": 704,
+        "empty": 48
+      },
+      "out": {
+        "plans": 704,
+        "empty": 224
+      }
+    },
+    "all": {
+      "gym": {
+        "plans": 704,
+        "empty": 0
+      },
+      "home": {
+        "plans": 704,
+        "empty": 16
+      },
+      "out": {
+        "plans": 704,
+        "empty": 136
+      }
+    }
+  },
+  "worstCells": [
+    {
+      "target": "shoulders",
+      "loc": "out",
+      "lv": "typical",
+      "emptyRate": 1,
+      "painFreeEmpty": 1
+    },
+    {
+      "target": "biceps",
+      "loc": "out",
+      "lv": "typical",
+      "emptyRate": 1,
+      "painFreeEmpty": 1
+    },
+    {
+      "target": "biceps",
+      "loc": "out",
+      "lv": "all",
+      "emptyRate": 1,
+      "painFreeEmpty": 1
+    },
+    {
+      "target": "chest",
+      "loc": "home",
+      "lv": "typical",
+      "emptyRate": 0.5,
+      "painFreeEmpty": 0
+    },
+    {
+      "target": "forearms",
+      "loc": "out",
+      "lv": "typical",
+      "emptyRate": 0.5,
+      "painFreeEmpty": 0
+    },
+    {
+      "target": "forearms",
+      "loc": "out",
+      "lv": "all",
+      "emptyRate": 0.5,
+      "painFreeEmpty": 0
+    },
+    {
+      "target": "chest",
+      "loc": "out",
+      "lv": "typical",
+      "emptyRate": 0.375,
+      "painFreeEmpty": 0
+    },
+    {
+      "target": "triceps",
+      "loc": "out",
+      "lv": "typical",
+      "emptyRate": 0.375,
+      "painFreeEmpty": 0
+    },
+    {
+      "target": "triceps",
+      "loc": "out",
+      "lv": "all",
+      "emptyRate": 0.375,
+      "painFreeEmpty": 0
+    },
+    {
+      "target": "cardio",
+      "loc": "home",
+      "lv": "typical",
+      "emptyRate": 0.25,
+      "painFreeEmpty": 0
+    }
+  ],
+  "typicalNoPainEmpty": [
+    "shoulders@out",
+    "biceps@out"
+  ],
+  "errors": []
+}
