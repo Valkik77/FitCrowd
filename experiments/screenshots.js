@@ -9,7 +9,7 @@ const {open}=require('./harness');const D=(process.env.OUT||'../docs/screenshots
  const a=await page.$eval('#partsWrap',e=>{const r=e.getBoundingClientRect();return{x:r.x,w:r.width}});const b=await page.$eval('#eq',e=>e.getBoundingClientRect().bottom+scrollY);
  const loc=await page.$eval('label[for=loc]',e=>e.getBoundingClientRect().y+scrollY);
  await page.screenshot({path:D+'equipment_by_part.png',clip:{x:a.x-12,y:loc-8,width:a.w+24,height:b-loc+16},fullPage:true});
- const pw=await page.$$('#list [data-pw]'),pr=await page.$$('#list [data-pr]');await pw[0].fill('40');await pr[0].fill('12');await page.click('#saveFb');await page.waitForTimeout(300);
+ await page.fill('#list .ex:first-child [data-f=w0]','40');await page.fill('#list .ex:first-child [data-f=r0]','12');await page.click('#saveFb');await page.waitForTimeout(300);
  await (await page.$('#list .ex')).screenshot({path:D+'progression_row.png'});
  await page.click('#list [data-alt]');await page.waitForTimeout(300);await (await page.$('#list .ex')).screenshot({path:D+'substitutes.png'});
  await page.click('#list [data-tomy]');await page.click('[data-src=mine]');await page.waitForTimeout(600);await page.click('[data-mypart=back]');await page.waitForTimeout(150);

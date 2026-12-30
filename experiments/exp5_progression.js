@@ -37,5 +37,23 @@ await page.selectOption('#list select[data-mr]','10–15');await page.waitForTim
 chk('次數下拉改成 10–15 後保留',await page.$eval('#list select[data-mr]',e=>e.value)==='10–15');
 await page.reload();await page.waitForFunction(()=>window.__fc);await page.waitForTimeout(200);
 chk('重新整理後我的菜單仍在（本機儲存）',(await page.$$('#list .ex')).length===2);
-const s={progression:{n:out.prog.length,pass:out.prog.filter(x=>x.pass).length,cases:out.prog},equipmentByPart:out.eq,myPlanUI:{n:ui.length,pass:ui.filter(x=>x.pass).length,cases:ui}};
+// Logging UI: back-dated entry, per-set weights/reps, strength + cardio in one plan
+const lg=[];const lchk=(name,ok)=>lg.push({name,pass:!!ok});
+await page.evaluate(()=>{localStorage.clear()});await page.reload();await page.waitForFunction(()=>window.__fc);
+await page.evaluate(()=>{document.querySelector('input[name=part][value=full]').click()});await page.click('input[name=part][value=chest]');
+await page.check('#addC');await page.selectOption('#cmin','20');await page.waitForTimeout(150);
+const metas=await page.$$eval('#list .meta',e=>e.map(x=>x.textContent));lchk('勾「練完加有氧」後同一份菜單有胸與有氧',metas.some(x=>x.includes('有氧'))&&metas.some(x=>x.includes('胸')));
+lchk('肌力動作依組數出現每組輸入列',(await page.$$('#list .ex:first-child .setrow')).length===3);
+await page.fill('#list .ex:first-child [data-f=w0]','40');await page.fill('#list .ex:first-child [data-f=r0]','12');
+await page.fill('#list .ex:first-child [data-f=w1]','40');await page.fill('#list .ex:first-child [data-f=r1]','10');
+await page.click('#list .ex:first-child [data-addset]');await page.waitForTimeout(100);
+lchk('「＋ 加一組」後多一列且已填數值保留',(await page.$$('#list .ex:first-child .setrow')).length===4&&await page.$eval('#list .ex:first-child [data-f=r1]',e=>e.value)==='10');
+await page.fill('#list .ex:first-child [data-f=w3]','37.5');await page.fill('#list .ex:first-child [data-f=r3]','9');
+await page.fill('#list .ex:last-child [data-f=spd]','9.5');
+await page.fill('#logDate','2026-12-27');await page.click('#saveFb');await page.waitForTimeout(200);
+const L=await page.evaluate(()=>JSON.parse(localStorage.getItem(Object.keys(localStorage).find(k=>k.endsWith('log2'))))[0]);
+lchk('補登日期存為 12/27',new Date(L.t).getDate()===27&&new Date(L.t).getMonth()===11);
+lchk('只記錄有填次數的組（3 組）',L.prog[0].sets.length===3&&L.prog[0].sets[2].w===37.5);
+lchk('有氧記錄速度與分鐘',L.cardio[0].spd===9.5&&L.cardio[0].min===20);
+const s={loggingUI:{n:lg.length,pass:lg.filter(x=>x.pass).length,cases:lg},progression:{n:out.prog.length,pass:out.prog.filter(x=>x.pass).length,cases:out.prog},equipmentByPart:out.eq,myPlanUI:{n:ui.length,pass:ui.filter(x=>x.pass).length,cases:ui}};
 fs.writeFileSync('../results/exp5_functional.json',JSON.stringify(s,null,2));console.log(JSON.stringify(s,null,1));await close()})();

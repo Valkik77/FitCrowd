@@ -105,7 +105,10 @@ ol{padding-left:22px}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;gap:0}
 .seg button{border:0;border-radius:0;background:var(--bg)}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .ex .prog{grid-column:2/4;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:var(--soft);border-radius:10px;padding:8px 10px}
-.prog .sug{font-size:14px;color:var(--blue);flex:1 1 220px}
+.prog .sug{font-size:14px;color:var(--blue);flex:1 1 100%}
+.sets{display:grid;gap:6px;width:100%}.setrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.setrow>b{min-width:3.6em;font-size:13px;color:var(--mute);font-weight:500}
+.setrow label{margin:0;display:flex;gap:4px;align-items:center;font-size:13px}.prog .mini{min-height:36px}
+input[type=date]{width:100%;font:16px Barlow,"Noto Sans TC",sans-serif;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
 .prog label{margin:0;display:flex;gap:6px;align-items:center;font-size:13px}
 .prog input,.my input{width:76px;min-height:40px;padding:6px 8px}
 .my{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:20px;font-weight:800;margin-top:6px}.my input[type=text]{width:84px}.my small{font:500 13px Barlow,'Noto Sans TC';color:var(--mute)}
@@ -145,7 +148,8 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <h2 data-i="profile"></h2>
    <label for="goal" data-i="goal"></label><select id="goal"></select>
    <div id="partsWrap"><label data-i="parts"></label><div class="chips" id="parts"></div>
-    <div class="row" style="margin-top:8px"><button class="mini" data-preset="push" data-i="prPush"></button><button class="mini" data-preset="pull" data-i="prPull"></button><button class="mini" data-preset="leg" data-i="prLeg"></button></div></div>
+    <div class="row" style="margin-top:8px"><button class="mini" data-preset="push" data-i="prPush"></button><button class="mini" data-preset="pull" data-i="prPull"></button><button class="mini" data-preset="leg" data-i="prLeg"></button></div>
+    <div class="row" style="margin-top:10px"><label class="chip"><input type="checkbox" id="addC"><span data-i="addC"></span></label><select id="cmin" aria-label="min" style="width:auto"><option>10</option><option selected>15</option><option>20</option><option>30</option></select><span class="small" data-i="sMin"></span></div></div>
    <div id="cardioWrap" hidden><label for="cstyle" data-i="cstyle"></label><select id="cstyle"></select></div>
    <label for="time" data-i="time"></label>
    <select id="time"><option>20</option><option>30</option><option selected>45</option><option>60</option><option>75</option><option>90</option></select>
@@ -173,6 +177,8 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    </div>
    <div class="card" style="margin-top:22px">
     <h2 data-i="fb"></h2>
+    <label for="logDate" data-i="logDate"></label><input type="date" id="logDate">
+    <p class="small" style="margin:4px 0 0" data-i="logDateNote"></p>
     <label for="done"><span data-i="done"></span> <b id="doneV">100%</b></label><input id="done" type="range" min="0" max="100" step="10" value="100">
     <label for="rpe"><span data-i="rpe"></span> <b id="rpeV">7</b></label><input id="rpe" type="range" min="1" max="10" value="7">
     <label for="fbNote" data-i="fbNote"></label><input id="fbNote" type="text" maxlength="120">
@@ -267,7 +273,7 @@ pt_forearms:'前臂',pa_wflex:'屈腕',pa_wext:'伸腕／反握',pa_grip:'握力
 eqFor:'{p}會用到的器材',eqNone:'所選部位可徒手訓練，不需勾選器材',
 srcAuto:'系統推薦',srcMine:'我的菜單',myAdd:'加入動作',myAddPh:'輸入動作名稱搜尋（中文或英文）',myCopy:'把系統推薦複製成我的菜單',myClear:'清空我的菜單',
 myEmpty:'我的菜單還是空的。在上面選部位，按「＋」把動作加進來；也可以在系統推薦的菜單裡按「＋ 我的菜單」。',myHow:'選部位 → 按「＋」加入（再按一次取消）。灰色的動作需要你沒勾選的器材。',myMore:'找不到？搜尋全部 876 個動作',toMy:'＋ 我的菜單',inMy:'✓ 已在我的菜單',naEq:'需要的器材沒勾選',repsOther:'其他',addMine:'＋ 加入我的菜單',addedMine:'已加入我的菜單 ✓',up:'上移',down:'下移',del:'移除',sets:'組數',reps:'次數',
-progKg:'重量 kg',progReps:'最後一組次數',progNew:'第一次做：記下重量和次數，下次會自動建議',progUp:'上次 {w0} kg × {r}，已達上限 → 今天 {w} kg',progRep:'上次 {w} kg × {r} → 今天同重量，多做 1 下（目標 {lo}–{hi}）',progHold:'上次 {w} kg 很吃力（RPE ≥ 9）→ 今天維持 {w} kg',progDown:'上次只做到 {r} 下 → 今天降到 {w} kg',progBw:'上次 {r} 下 → 今天試 {n} 下',
+addC:'練完加有氧',logDate:'訓練日期',logDateNote:'忘記記錄時，可以改成當天的日期再送出。',setN:'第 {n} 組',setAdd:'＋ 加一組',kgU:'kg',repU:'下',secU:'秒',spd:'速度 km/h',incl:'坡度／阻力',minU:'分鐘',logHint:'每組可填重量與次數，不填的組不會記錄。',cardioHint:'可填速度、坡度或阻力與實際分鐘，不填也可以。',progKg:'重量 kg',progReps:'最後一組次數',progNew:'第一次做：記下重量和次數，下次會自動建議',progUp:'上次 {w0} kg × {r}，已達上限 → 今天 {w} kg',progRep:'上次 {w} kg × {r} → 今天同重量，多做 1 下（目標 {lo}–{hi}）',progHold:'上次 {w} kg 很吃力（RPE ≥ 9）→ 今天維持 {w} kg',progDown:'上次只做到 {r} 下 → 今天降到 {w} kg',progBw:'上次 {r} 下 → 今天試 {n} 下',
 progNote:'加重規則：最後一組做到次數上限就加重約 5%（取最接近的重量：槓鈴、器械以 2.5 kg、啞鈴以 1 kg 為單位，至少加一單位），沒到上限就同重量多做 1 下；上次 RPE ≥ 9 則維持。依 ACSM（2009）「超過目標次數就加 2–10% 負荷」的原則。',progSaved:'已記錄重量與次數，下次菜單會依此建議。',
 peakNote:'UC Berkeley 校園健身房，2015/08–2017/03 每 10 分鐘記錄一次人數，共 62,184 筆；下面是每個時段的平均人數。',
 peakSrc:'資料：Kaggle「Crowdedness at the Campus Gym」（Nick Rose，ODbL 授權）。這是美國的校園健身房，不是高雄，用來驗證尖峰圖的做法；在地數據靠右欄「本站打卡」累積。',
@@ -328,7 +334,7 @@ pt_forearms:'Forearms',pa_wflex:'wrist flexion',pa_wext:'wrist extension / rever
 eqFor:'Equipment for {p}',eqNone:'These areas can be trained with bodyweight — no equipment to tick',
 srcAuto:'Suggested',srcMine:'My plan',myAdd:'Add an exercise',myAddPh:'Search exercise name',myCopy:'Copy the suggested plan into My plan',myClear:'Clear My plan',
 myEmpty:'My plan is empty. Pick a body part above and tap “+” to add exercises, or tap “+ My plan” on any suggested exercise.',myHow:'Pick a body part → tap “+” to add (tap again to remove). Greyed-out exercises need equipment you haven’t ticked.',myMore:'Can’t find it? Search all 876 exercises',toMy:'+ My plan',inMy:'✓ In My plan',naEq:'Needs equipment you didn’t tick',repsOther:'Other',addMine:'+ Add to My plan',addedMine:'Added to My plan ✓',up:'Up',down:'Down',del:'Remove',sets:'Sets',reps:'Reps',
-progKg:'Weight kg',progReps:'Reps on last set',progNew:'First time: log the weight and reps; next time you get a suggestion',progUp:'Last {w0} kg × {r}, top of range → today {w} kg',progRep:'Last {w} kg × {r} → same weight, one more rep (target {lo}–{hi})',progHold:'Last {w} kg felt very hard (RPE ≥ 9) → stay at {w} kg',progDown:'Only {r} reps last time → today {w} kg',progBw:'Last {r} reps → try {n} today',
+addC:'Add cardio after',logDate:'Workout date',logDateNote:'Forgot to log? Pick the day you trained, then send.',setN:'Set {n}',setAdd:'+ Add a set',kgU:'kg',repU:'reps',secU:'s',spd:'Speed km/h',incl:'Incline / level',minU:'min',logHint:'Log weight and reps per set; empty sets are skipped.',cardioHint:'Optionally log speed, incline or level, and actual minutes.',progKg:'Weight kg',progReps:'Reps on last set',progNew:'First time: log the weight and reps; next time you get a suggestion',progUp:'Last {w0} kg × {r}, top of range → today {w} kg',progRep:'Last {w} kg × {r} → same weight, one more rep (target {lo}–{hi})',progHold:'Last {w} kg felt very hard (RPE ≥ 9) → stay at {w} kg',progDown:'Only {r} reps last time → today {w} kg',progBw:'Last {r} reps → try {n} today',
 progNote:'Progression rule: hit the top of the rep range on the last set and the weight goes up about 5% (rounded to the nearest available step: 2.5 kg for barbells and machines, 1 kg for dumbbells, at least one step); otherwise same weight, one more rep; RPE ≥ 9 last time means hold. Based on ACSM (2009): add 2–10% load once you exceed the target reps.',progSaved:'Weights and reps saved; the next plan will suggest from them.',
 peakNote:'UC Berkeley campus gym: head counts every 10 minutes from Aug 2015 to Mar 2017, 62,184 records. Bars show the average number of people per hour.',
 peakSrc:'Data: Kaggle “Crowdedness at the Campus Gym” (Nick Rose, ODbL). This is a US campus gym, not Kaohsiung; it validates the chart method. Local data comes from check-ins (right column).',
@@ -412,19 +418,19 @@ const hash=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
 const rk={};CORE.forEach(e=>{const key=e.g+e.p;const i=rk[key]=(rk[key]??-1)+1;e.sc=-i});
 const byId=Object.fromEntries(CORE.map(e=>[e.id,e]));
 
-let P=Object.assign({src:'auto',goal:'hyp',parts:['full'],cstyle:'steady',time:'45',loc:'gym',eqBy:{...DEF},pain:[],sev:'1',mode:'normal',off:6},store.get('profile3',{}));
+let P=Object.assign({addC:false,cmin:'15',src:'auto',goal:'hyp',parts:['full'],cstyle:'steady',time:'45',loc:'gym',eqBy:{...DEF},pain:[],sev:'1',mode:'normal',off:6},store.get('profile3',{}));
 let chosen=store.get('chosen3',{}),blocked=store.get('blocked3',[]),shortMode=false,plan=[],openAlt=null;
 const curEq=()=>P.eqBy[P.loc]||DEF[P.loc];
 
 function opts(sel,list){sel.innerHTML=list.map(([v,k])=>`<option value="${v}">${esc(t(k))}</option>`).join('')}
 const chip=(name,k,label,on)=>`<label class="chip"><input type="checkbox" name="${name}" value="${k}" ${on?'checked':''}>${esc(label)}</label>`;
-function eqGroups(){if(P.mode==='busy')return new Set(FULL.slice(0,4).map(x=>x[0]));if(P.goal==='cardio')return new Set(['cardio']);
+function eqGroups(){if(addCardio()){const s=P.parts.includes('full')?new Set(FULL.map(x=>x[0])):new Set(P.parts);s.add('cardio');return s}if(P.mode==='busy')return new Set(FULL.slice(0,4).map(x=>x[0]));if(P.goal==='cardio')return new Set(['cardio']);
  const s=P.goal==='hea'||P.parts.includes('full')?new Set(FULL.map(x=>x[0])):new Set(P.parts);if(P.goal==='hea')s.add('cardio');return s}
 function relEq(){const gs=eqGroups();return new Set(CORE.filter(e=>gs.has(e.g)).flatMap(e=>e.req.flatMap(r=>r.r)))}
 const locKeys=()=>GROUPS[P.loc].flatMap(g=>g[1]);
 function eqSections(){
  if(P.goal==='hyp'&&P.mode!=='busy'){const parts=P.parts.includes('full')?[...new Set(FULL.map(x=>x[0]))]:PARTS.filter(k=>k!=='full'&&P.parts.includes(k));
-  return parts.map(g=>[t('eqFor',{p:t('pt_'+g)}),locKeys().filter(k=>CORE.some(e=>e.g===g&&e.req.some(r=>r.r.includes(k))))]).filter(s=>s[1].length)}
+  return parts.concat(addCardio()?['cardio']:[]).map(g=>[t('eqFor',{p:t('pt_'+g)}),locKeys().filter(k=>CORE.some(e=>e.g===g&&e.req.some(r=>r.r.includes(k))))]).filter(s=>s[1].length)}
  const rel=relEq();return GROUPS[P.loc].map(([g,all])=>[t(g),all.filter(k=>rel.has(k))]).filter(s=>s[1].length)}
 function drawEq(){const eq=curEq(),secs=eqSections();
  $('#eq').innerHTML=secs.length?secs.map(([lab,keys],i)=>`<div class="eqg"><div class="hd"><span>${esc(lab)}</span><span class="row"><button class="mini" data-gall="${i}">${t('all')}</button><button class="mini" data-gnone="${i}">${t('none')}</button></span></div><div class="chips">${keys.map(k=>chip('eq',k,eqL(k),eq.includes(k))).join('')}</div></div>`).join('')
@@ -432,13 +438,13 @@ function drawEq(){const eq=curEq(),secs=eqSections();
 function drawForm(){
  opts($('#goal'),[['hyp','g_hyp'],['cardio','g_cardio'],['hea','g_hea']]);opts($('#loc'),[['gym','l_gym'],['home','l_home'],['out','l_out']]);
  opts($('#sev'),[['1','s1'],['2','s2']]);opts($('#mode'),[['normal','m_normal'],['busy','m_busy'],['back','m_back']]);opts($('#cstyle'),[['steady','cs_steady'],['int','cs_int']]);
- $('#goal').value=P.goal;$('#time').value=P.time;$('#loc').value=P.loc;$('#sev').value=P.sev;$('#mode').value=P.mode;$('#cstyle').value=P.cstyle;
+ $('#goal').value=P.goal;$('#time').value=P.time;$('#loc').value=P.loc;$('#sev').value=P.sev;$('#mode').value=P.mode;$('#cstyle').value=P.cstyle;$('#addC').checked=!!P.addC;$('#cmin').value=P.cmin||'15';
  $('#parts').innerHTML=PARTS.map(k=>chip('part',k,t('pt_'+k),P.parts.includes(k))).join('');
  $('#partsWrap').hidden=P.goal!=='hyp';$('#cardioWrap').hidden=P.goal!=='cardio';
  document.querySelectorAll('[data-src]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.src===P.src));$('#myTools').hidden=P.src!=='mine';if(P.src==='mine')drawMyPick();
  drawEq();$('#pain').innerHTML=JOINTS.map(k=>chip('pain',k,t('j_'+k),P.pain.includes(k))).join('')}
 function readForm(){
- P.goal=$('#goal').value;P.time=$('#time').value;P.sev=$('#sev').value;P.mode=$('#mode').value;P.cstyle=$('#cstyle').value;
+ P.goal=$('#goal').value;P.time=$('#time').value;P.sev=$('#sev').value;P.mode=$('#mode').value;P.cstyle=$('#cstyle').value;P.addC=$('#addC').checked;P.cmin=$('#cmin').value;
  P.parts=[...document.querySelectorAll('input[name=part]:checked')].map(i=>i.value);
  const vis=new Set([...document.querySelectorAll('input[name=eq]')].map(i=>i.value));P.eqBy[P.loc]=[...new Set([...curEq().filter(k=>!vis.has(k)),...[...document.querySelectorAll('input[name=eq]:checked')].map(i=>i.value)])];
  P.pain=[...document.querySelectorAll('input[name=pain]:checked')].map(i=>i.value);
@@ -464,19 +470,27 @@ function suggest(e,s){const h=PROG[e.id];const [lo,hi]=rRange(s.reps);if(!h||!h.
  if(L.r>=hi){const w=r1(L.w+inc);return{w,txt:t('progUp',{w0:L.w,r:L.r,w})}}
  if(L.r<lo){const w=r1(Math.max(0,Math.round(L.w*0.9/st)*st));return{w,txt:t('progDown',{r:L.r,w})}}
  return{w:L.w,txt:t('progRep',{w:L.w,r:L.r,lo,hi})}}
-function progBox(e,s){if(s.hold||s.min!=null)return '';const sg=suggest(e,s),d=draft[e.id]||{},id=esc(e.id);
- return `<div class="prog"><span class="sug">${esc(sg.txt)}</span><span class="row">${isLoaded(e)?`<label>${t('progKg')}<input type="number" inputmode="decimal" step="0.5" min="0" data-pw="${id}" value="${esc(d.w??sg.w??'')}"></label>`:''}<label>${t('progReps')}<input type="number" inputmode="numeric" min="0" max="200" data-pr="${id}" value="${esc(d.r??'')}"></label></span></div>`}
-function snap(x){return{id:x.id,n:x.n,zh:x.zh||'',mu:x.mu||[],mu2:x.mu2||[],eqRaw:x.eqRaw??null,lv:x.lv,c:x.c,img:x.img||[],ins:x.ins||[],sets:3,reps:x.me==='compound'?'8–12':'10–15'}}
+let extra=store.get('extraSets',{});
+const dv=(k,f,def)=>{const v=draft[k+'|'+f];return v!==undefined?v:(def??'')};
+function progBox(e,s){const k=esc(s.key),id=esc(e.id);
+ if(s.min!=null){return `<div class="prog"><span class="sug">${t('cardioHint')}</span><div class="setrow">
+  <label>${t('spd')}<input type="number" inputmode="decimal" step="0.1" min="0" max="40" data-lk="${k}" data-ex="${id}" data-f="spd" value="${esc(dv(s.key,'spd'))}"></label>
+  <label>${t('incl')}<input type="number" inputmode="decimal" step="0.5" min="0" max="40" data-lk="${k}" data-ex="${id}" data-f="inc" value="${esc(dv(s.key,'inc'))}"></label>
+  <label>${t('minU')}<input type="number" inputmode="numeric" min="0" max="300" data-lk="${k}" data-ex="${id}" data-f="min" value="${esc(dv(s.key,'min',s.min))}"></label></div></div>`}
+ const sg=s.hold?{txt:''}:suggest(e,s),ld=!s.hold&&isLoaded(e),n=Math.max(1,(+s.sets||1)+(extra[s.key]||0));
+ const rows=Array.from({length:n},(_,i)=>`<div class="setrow"><b>${t('setN',{n:i+1})}</b>${ld?`<label><input type="number" inputmode="decimal" step="0.5" min="0" data-lk="${k}" data-ex="${id}" data-f="w${i}" value="${esc(dv(s.key,'w'+i,sg.w))}" aria-label="${t('setN',{n:i+1})} ${t('kgU')}">${t('kgU')}</label>×`:''}<label><input type="number" inputmode="numeric" min="0" max="300" data-lk="${k}" data-ex="${id}" data-f="r${i}" value="${esc(dv(s.key,'r'+i))}" aria-label="${t('setN',{n:i+1})} ${t(s.hold?'secU':'repU')}">${t(s.hold?'secU':'repU')}</label></div>`).join('');
+ return `<div class="prog">${sg.txt?`<span class="sug">${esc(sg.txt)}</span>`:''}<div class="sets">${rows}</div><button class="mini" data-addset="${k}">${t('setAdd')}</button></div>`}
+function snap(x){const cg=(byId[x.id]||x).g==='cardio';return{g:(byId[x.id]||x).g||'',min:cg?15:undefined,id:x.id,n:x.n,zh:x.zh||'',mu:x.mu||[],mu2:x.mu2||[],eqRaw:x.eqRaw??null,lv:x.lv,c:x.c,img:x.img||[],ins:x.ins||[],sets:3,reps:x.me==='compound'?'8–12':'10–15'}}
 function addMine(x){if(!x)return;MY.push(snap(x));store.set('my',MY)}
 function genMine(){$('#short').hidden=true;
- plan=MY.map((m,i)=>({mine:true,i,key:'my.'+i,ex:byId[m.id]||m,sets:+m.sets||3,reps:m.reps||'8–12',hold:HOLD.includes(m.id)}));
- const dur=plan.length?8+plan.reduce((a,s)=>a+s.sets*(90+45)/60+1,0):0;
+ plan=MY.map((m,i)=>{const e=byId[m.id]||m,cg=e.g==='cardio';return{mine:true,i,key:'my.'+i,ex:e,sets:+m.sets||3,reps:m.reps||'8–12',hold:HOLD.includes(m.id),min:cg?(+m.min||15):undefined}});
+ const dur=plan.length?8+plan.reduce((a,s)=>a+(s.min??(s.sets*(90+45)/60+1)),0):0;
  $('#sum').innerHTML=`<span>${t('sGoal')} <b>${t('srcMine')}</b></span><span>${t('sDur')} <b>${Math.round(dur)} ${t('sMin')}</b></span><span>${t('sRest')} <b>90 ${t('sSec')}</b></span>`;
  $('#alerts').innerHTML=plan.length?`<div class="note n-warm"><b>${t('warm')}</b><span class="tent">${t('tent')}</span>　${esc(t('warmBase'))}</div>`:'';
  $('#list').innerHTML=plan.length?plan.map((s,i)=>{const e=s.ex;return `<div class="ex"><button class="th" data-info="${esc(e.id)}" aria-label="${esc(t('bInfo'))}">${thumb(e)||i+1}</button>
   <div><div class="nm">${i+1}. ${esc(exName(e))}</div>${exSub(e)?`<div class="small">${esc(exSub(e))}</div>`:''}<div class="meta">${esc((e.mu||[]).map(m=>tr(MU,m)).join(', '))} · ${esc(e.req?eqText(e):tr(DEQ,e.eqRaw))}</div>
-  <div class="my"><span class="step" role="group" aria-label="${t('sets')}"><button data-sm="${i}" aria-label="−">−</button><span class="num">${s.sets}</span><button data-sp="${i}" aria-label="+">+</button></span><span>${t('sets')}</span>
-   <select data-mr="${i}" aria-label="${t('reps')}">${repOpts(s)}</select></div></div>
+  ${s.min!=null?`<div class="my"><select data-mmin="${i}" aria-label="${t('minU')}">${[5,10,15,20,25,30,45,60].map(v=>`<option value="${v}" ${v===s.min?'selected':''}>${v} ${t('minU')}</option>`).join('')}</select></div>`:`<div class="my"><span class="step" role="group" aria-label="${t('sets')}"><button data-sm="${i}" aria-label="−">−</button><span class="num">${s.sets}</span><button data-sp="${i}" aria-label="+">+</button></span><span>${t('sets')}</span>
+   <select data-mr="${i}" aria-label="${t('reps')}">${repOpts(s)}</select></div>`}</div>
   ${progBox(e,s)}
   <div class="acts"><button data-info="${esc(e.id)}">${t('bInfo')}</button><button data-up="${i}" ${i?'':'disabled'}>${t('up')}</button><button data-down="${i}" ${i<plan.length-1?'':'disabled'}>${t('down')}</button><button data-del="${i}">${t('del')}</button></div></div>`}).join(''):`<p class="small">${t('myEmpty')}</p>`;
  $('#checks').innerHTML='';
@@ -484,7 +498,7 @@ function genMine(){$('#short').hidden=true;
 const REPSET=['6–10','8–12','10–15','12–15','15–20'],HOLDSET=['20–30','30–45','45–60'];
 const repOpts=s=>{const L=s.hold?HOLDSET:REPSET;const all=L.includes(s.reps)?L:[s.reps,...L];return all.map(r=>`<option value="${esc(r)}" ${r===s.reps?'selected':''}>${esc(r)} ${t(s.hold?'sSec':'reps')}</option>`).join('')};
 let myPart=store.get('myPart','chest');
-function drawMyPick(){const parts=PARTS.filter(p=>p!=='full');
+function drawMyPick(){const parts=PARTS.filter(p=>p!=='full').concat('cardio');
  $('#myParts').innerHTML=parts.map(p=>`<button class="chip" data-mypart="${p}" aria-pressed="${p===myPart}" style="${p===myPart?'background:var(--ink);color:var(--bg)':''}">${t('pt_'+p)}</button>`).join('');
  const L=CORE.filter(e=>e.g===myPart).sort((a,b)=>(reqSet(b)?1:0)-(reqSet(a)?1:0)||b.sc-a.sc);
  $('#myPick').innerHTML=L.map(e=>{const on=MY.some(m=>m.id===e.id),ok=!!reqSet(e);
@@ -493,10 +507,11 @@ function toggleMine(id){const i=MY.findIndex(m=>m.id===id);if(i>=0)MY.splice(i,1
 function drawMyRes(){const q=$('#myQ').value.trim().toLowerCase();if(!q){$('#myRes').innerHTML='';return}
  const pool=LIB||CORE;const r=pool.filter(x=>x.n.toLowerCase().includes(q)||(x.zh&&x.zh.includes(q))).sort((a,b)=>(b.zh?1:0)-(a.zh?1:0)).slice(0,8);
  $('#myRes').innerHTML=r.map(x=>`<button data-addmy="${esc(x.id)}"><span>${esc(exName(x))}${exSub(x)?` <span class="small">${esc(exSub(x))}</span>`:''}</span><span class="small">${esc((x.mu||[]).map(m=>tr(MU,m)).join(', '))}</span></button>`).join('')}
+const addCardio=()=>P.goal==='hyp'&&P.mode!=='busy'&&!!P.addC;
 function buildSlots(){
  if(P.mode==='busy')return FULL.slice(0,4).map(([g,p])=>({g,p}));
  if(P.goal==='cardio')return 'cardio';
- const per=P.goal==='hyp'?7:6;let n=Math.max(2,Math.min(9,Math.floor((+P.time-8)/per)));if(shortMode)n=Math.min(n,3);
+ const per=P.goal==='hyp'?7:6;const T=+P.time-(addCardio()?+P.cmin:0);let n=Math.max(2,Math.min(9,Math.floor((T-8)/per)));if(shortMode)n=Math.min(n,3);
  if(P.goal==='hea'||P.parts.includes('full'))return FULL.slice(0,Math.min(n,FULL.length)).map(([g,p])=>({g,p}));
  const sel=PARTS.filter(k=>k!=='full'&&P.parts.includes(k));if(!sel.length)return [];
  const q=Object.fromEntries(sel.map(g=>[g,[...PRI[g]]]));const out=[];
@@ -526,6 +541,7 @@ function generate(){if(P.src==='mine'){genMine();return}
    return{g,p,key,ex,alts:c.filter(e=>e!==ex).slice(0,3),sets,reps,fail,hold:HOLD.includes(ex.id)}});
   const seen=new Set();plan=plan.filter(s=>{if(s.ex)return true;const k=s.g+s.p;if(seen.has(k))return false;seen.add(k);return true});
   if(P.goal==='hea'&&P.mode==='normal'&&+P.time>=45&&!shortMode){const c=cands('cardio','cardio');if(c.length){const key='cardio.cardio.0';const ex=c.find(e=>e.id===chosen[key])||c[0];plan.push({g:'cardio',p:'cardio',key,ex,alts:c.filter(e=>e!==ex).slice(0,3),min:10,i:'mod'})}}
+  if(addCardio()){const c=cands('cardio','cardio');if(c.length){const key='cardio.cardio.0';const ex=c.find(e=>e.id===chosen[key])||c[0];plan.push({g:'cardio',p:'cardio',key,ex,alts:c.filter(e=>e!==ex).slice(0,3),min:+P.cmin,i:'mod'})}}
   dur=8+plan.filter(s=>s.ex).reduce((a,s)=>a+(s.min??(s.sets*(rest+45)/60+1)),0)}
  $('#short').textContent=t(shortMode?'shortOff':'shortOn');$('#short').hidden=P.goal==='cardio'&&P.mode!=='busy';
  const partTxt=P.goal==='hyp'&&P.mode!=='busy'?' · '+P.parts.map(k=>t('pt_'+k)).join(SEP()):'';
@@ -546,7 +562,7 @@ function generate(){if(P.src==='mine'){genMine();return}
   const alt=openAlt===s.key?`<div class="alt"><b>${esc(t('altTitle',{n:exName(e),p:t('pa_'+s.p)}))}</b>${s.alts.length?s.alts.map(a=>`<button class="opt" data-swap="${esc(s.key)}" data-id="${esc(a.id)}"><span>${esc(exName(a))}<br><span class="small">${esc(eqText(a))} · ${esc(a.mu.map(m=>tr(MU,m)).join(', '))}</span></span></button>`).join(''):`<p class="small">${t('noAlt')}</p>`}</div>`:'';
   const big=s.min!=null?`${s.min}<span style="font-size:20px"> ${t('sMin')}</span><small>${s.i==='int'?esc(t('iInt',{r:s.r})):t(s.i==='easy'?'iEasy':'iMod')}</small>`:`${s.sets}×${s.reps}<small>${s.fail?t('nearFail'):t(s.hold?'hold':'setsReps')}</small>`;
   return `<div class="ex new"><button class="th" data-info="${esc(e.id)}" aria-label="${esc(t('bInfo'))}">${thumb(e)||i+1}</button>
-  <div><div class="nm">${i+1}. ${esc(exName(e))}</div>${exSub(e)?`<div class="small">${esc(exSub(e))}</div>`:''}<div class="meta">${t('pt_'+s.g)} · ${t('pa_'+s.p)} · ${esc(eqText(e))}</div>${ad}</div>
+  <div><div class="nm">${i+1}. ${esc(exName(e))}</div>${exSub(e)?`<div class="small">${esc(exSub(e))}</div>`:''}<div class="meta">${t('pt_'+s.g)}${s.g==='cardio'?'':' · '+t('pa_'+s.p)} · ${esc(eqText(e))}</div>${ad}</div>
   <div class="sr num">${big}</div>
   ${progBox(e,s)}<div class="acts"><button data-info="${esc(e.id)}">${t('bInfo')}</button><button data-busy="${esc(e.id)}" data-key="${esc(s.key)}">${t('bBusy')}</button><button data-alt="${esc(s.key)}">${t('bAlt')}</button><button data-hurt="${esc(e.id)}">${t('bHurt')}</button><button data-tomy="${esc(e.id)}" ${MY.some(m=>m.id===e.id)?'disabled':''}>${t(MY.some(m=>m.id===e.id)?'inMy':'toMy')}</button></div>${alt}</div>`}).join('');
  const eqOK=plan.every(s=>!s.ex||reqSet(s.ex)),painOK=plan.every(s=>!s.ex||!s.ex.j.some(j=>P.pain.includes(j)));
@@ -560,6 +576,7 @@ $('#list').addEventListener('click',ev=>{const b=ev.target.closest('button');if(
  else if(d.up!==undefined||d.down!==undefined){const i=+(d.up??d.down),j=d.up!==undefined?i-1:i+1;if(MY[j]){[MY[i],MY[j]]=[MY[j],MY[i]];store.set('my',MY);generate()}}
  else if(d.del!==undefined){MY.splice(+d.del,1);store.set('my',MY);generate();drawMyPick()}
  else if(d.sm!==undefined||d.sp!==undefined){const i=+(d.sm??d.sp);if(MY[i]){MY[i].sets=Math.max(1,Math.min(10,(+MY[i].sets||3)+(d.sp!==undefined?1:-1)));store.set('my',MY);generate()}}
+ else if(d.addset){extra[d.addset]=(extra[d.addset]||0)+1;store.set('extraSets',extra);generate()}
  else if(d.tomy){if(!MY.some(m=>m.id===d.tomy)){addMine(findEx(d.tomy));generate()}}
  else if(d.busy){blocked.push(d.busy);delete chosen[d.key];openAlt=d.key;store.set('blocked3',blocked);generate()}
  else if(d.alt){openAlt=openAlt===d.alt?null:d.alt;generate()}
@@ -568,10 +585,10 @@ $('#list').addEventListener('click',ev=>{const b=ev.target.closest('button');if(
   box.insertAdjacentHTML('beforeend',`<div class="alt"><b>${t('where')}</b><div class="row" style="margin-top:6px">${JOINTS.map(k=>`<button data-joint="${k}" data-from="${esc(d.hurt)}">${t('j_'+k)}</button>`).join('')}</div></div>`)}
  else if(d.joint){if(!P.pain.includes(d.joint))P.pain.push(d.joint);blocked.push(d.from);store.set('blocked3',blocked);store.set('profile3',P);drawForm();generate()}
 });
-$('#list').addEventListener('input',ev=>{const x=ev.target,d=x.dataset;
- if(d.pw!==undefined)(draft[d.pw]=draft[d.pw]||{}).w=x.value;else if(d.pr!==undefined)(draft[d.pr]=draft[d.pr]||{}).r=x.value});
+$('#list').addEventListener('input',ev=>{const d=ev.target.dataset;if(d.lk!==undefined)draft[d.lk+'|'+d.f]=ev.target.value});
 $('#list').addEventListener('change',ev=>{const x=ev.target,d=x.dataset;
  if(d.ms!==undefined&&MY[+d.ms]){MY[+d.ms].sets=Math.max(1,Math.min(10,+x.value||3));store.set('my',MY);generate()}
+ else if(d.mmin!==undefined&&MY[+d.mmin]){MY[+d.mmin].min=+x.value||15;store.set('my',MY);generate()}
  else if(d.mr!==undefined&&MY[+d.mr]){MY[+d.mr].reps=x.value.slice(0,9)||'8–12';store.set('my',MY);generate()}});
 $('#myParts').addEventListener('click',ev=>{const b=ev.target.closest('[data-mypart]');if(b){myPart=b.dataset.mypart;store.set('myPart',myPart);drawMyPick()}});
 $('#myPick').addEventListener('click',ev=>{const b=ev.target.closest('[data-pick]');if(b){toggleMine(b.dataset.pick);drawMyPick();generate()}});
@@ -585,7 +602,7 @@ $('#short').onclick=()=>{shortMode=!shortMode;generate()};
 $('#reset').onclick=()=>{chosen={};blocked=[];openAlt=null;store.set('chosen3',{});store.set('blocked3',[]);generate()};
 $('#loc').onchange=()=>{P.loc=$('#loc').value;drawEq();readForm();generate()};
 $('#goal').addEventListener('change',()=>{readForm();if(P.goal==='hyp'&&!P.parts.length){P.parts=['full'];drawForm()}drawEq();generate()});
-['time','sev','mode','cstyle'].forEach(id=>$('#'+id).addEventListener('change',()=>{readForm();drawEq();generate()}));
+['time','sev','mode','cstyle','addC','cmin'].forEach(id=>$('#'+id).addEventListener('change',()=>{readForm();drawEq();generate()}));
 $('#parts').addEventListener('change',ev=>{const v=ev.target.value;if(v==='full'&&ev.target.checked)document.querySelectorAll('input[name=part]').forEach(i=>{if(i.value!=='full')i.checked=false});else if(v!=='full'&&ev.target.checked)document.querySelector('input[name=part][value=full]').checked=false;readForm();drawEq();generate()});
 document.querySelectorAll('[data-preset]').forEach(b=>b.onclick=()=>{P.parts=[...PRESET[b.dataset.preset]];store.set('profile3',P);drawForm();generate()});
 $('#eq').addEventListener('change',ev=>{const x=ev.target;if(x.name==='eq')document.querySelectorAll('input[name=eq]').forEach(i=>{if(i.value===x.value)i.checked=x.checked});readForm();generate()});
@@ -624,12 +641,22 @@ $('#more').onclick=()=>{libN+=60;drawLib()};
 $('#lib').addEventListener('click',ev=>{const b=ev.target.closest('[data-lib]');if(b)showEx(LIB.find(x=>x.id===b.dataset.lib))});
 
 $('#done').oninput=()=>$('#doneV').textContent=$('#done').value+'%';$('#rpe').oninput=()=>$('#rpeV').textContent=$('#rpe').value;
-$('#saveFb').onclick=()=>{const lp=store.get('lastPlan3',null);const log=store.get('log2',[]);const r=+$('#rpe').value;
- const pr=[...document.querySelectorAll('#list [data-pr]')].map(i=>{const id=i.dataset.pr;const wi=[...document.querySelectorAll('#list [data-pw]')].find(x=>x.dataset.pw===id);return{id,r:Math.round(+i.value),w:wi?r1(+wi.value||0):0}}).filter(x=>x.r>0);
- pr.forEach(x=>{(PROG[x.id]=PROG[x.id]||[]).push({t:Date.now(),w:x.w,r:x.r,rpe:r});PROG[x.id]=PROG[x.id].slice(-20)});store.set('prog',PROG);draft={};
- log.unshift({t:Date.now(),items:lp?lp.items:[],dur:lp?lp.dur:0,done:+$('#done').value,rpe:r,note:$('#fbNote').value.slice(0,120),prog:pr});store.set('log2',log);
- $('#fbMsg').textContent=t(r>=9?'fbHigh':r<=5?'fbLow':'fbOk')+(pr.length?' '+t('progSaved'):'');$('#fbNote').value='';drawLog();drawWeek();generate()};
-function drawLog(){const log=store.get('log2',[]);$('#logList').innerHTML=log.length?`<table class="stack"><thead><tr><th>${t('lDate')}</th><th>${t('lEx')}</th><th>${t('lDone')}</th><th>RPE</th><th>${t('lNote')}</th></tr></thead><tbody>${log.map(l=>`<tr><td data-l="${t('lDate')}">${new Date(l.t).toLocaleDateString(lang==='zh'?'zh-TW':'en-GB')}</td><td data-l="${t('lEx')}">${esc(l.items.map(id=>{const e=findEx(id),p=(l.prog||[]).find(x=>x.id===id);const nm=e?exName(e):id;return p?`${nm} ${p.w?p.w+'kg':''}×${p.r}`:nm}).join(SEP()))}</td><td data-l="${t('lDone')}">${l.done}%</td><td data-l="RPE">${l.rpe}</td><td data-l="${t('lNote')}">${esc(l.note||'')}</td></tr>`).join('')}</tbody></table>`:`<p class="small">${t('logEmpty')}</p>`}
+const pad=n=>String(n).padStart(2,'0'),todayStr=()=>{const d=new Date();return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`};
+$('#logDate').value=todayStr();$('#logDate').max=todayStr();
+function logTime(){const v=$('#logDate').value;if(!v||v>=todayStr())return Date.now();const [y,m,d]=v.split('-').map(Number);return new Date(y,m-1,d,12).getTime()}
+function collect(){const g={};document.querySelectorAll('#list [data-lk]').forEach(x=>{const d=x.dataset;const o=g[d.lk]=g[d.lk]||{id:d.ex,f:{}};if(x.value!=='')o.f[d.f]=+x.value});
+ const prog=[],cardio=[];
+ for(const [k,o] of Object.entries(g)){const f=o.f;
+  if('min' in f||'spd' in f||'inc' in f){if(f.spd||f.inc||f.min)cardio.push({id:o.id,min:f.min||0,spd:f.spd||0,inc:f.inc||0});continue}
+  const sets=[];for(let i=0;i<30;i++){if(!(('r'+i) in f)&&!(('w'+i) in f))continue;const r=Math.round(f['r'+i]||0);if(r>0)sets.push({w:r1(f['w'+i]||0),r})}
+  if(sets.length){const L=sets[sets.length-1];prog.push({id:o.id,w:L.w,r:L.r,sets})}}
+ return{prog,cardio}}
+$('#saveFb').onclick=()=>{const lp=store.get('lastPlan3',null);const log=store.get('log2',[]);const r=+$('#rpe').value;const when=logTime();
+ const {prog:pr,cardio}=collect();
+ pr.forEach(x=>{const h=PROG[x.id]=PROG[x.id]||[];h.push({t:when,w:x.w,r:x.r,rpe:r,sets:x.sets});h.sort((a,b)=>a.t-b.t);PROG[x.id]=h.slice(-20)});store.set('prog',PROG);draft={};extra={};store.set('extraSets',{});
+ log.push({t:when,items:lp?lp.items:[],dur:lp?lp.dur:0,done:+$('#done').value,rpe:r,note:$('#fbNote').value.slice(0,120),prog:pr,cardio});log.sort((a,b)=>b.t-a.t);store.set('log2',log);
+ $('#fbMsg').textContent=t(r>=9?'fbHigh':r<=5?'fbLow':'fbOk')+(pr.length?' '+t('progSaved'):'');$('#fbNote').value='';$('#logDate').value=todayStr();drawLog();drawWeek();generate()};
+function drawLog(){const log=store.get('log2',[]);$('#logList').innerHTML=log.length?`<table class="stack"><thead><tr><th>${t('lDate')}</th><th>${t('lEx')}</th><th>${t('lDone')}</th><th>RPE</th><th>${t('lNote')}</th></tr></thead><tbody>${log.map(l=>`<tr><td data-l="${t('lDate')}">${new Date(l.t).toLocaleDateString(lang==='zh'?'zh-TW':'en-GB')}</td><td data-l="${t('lEx')}">${esc(l.items.map(id=>{const e=findEx(id),p=(l.prog||[]).find(x=>x.id===id),c=(l.cardio||[]).filter(x=>x.id===id);const nm=e?exName(e):id;if(p)return `${nm} ${(p.sets||[p]).map(x=>(x.w?x.w+'kg×':'×')+x.r).join(' / ')}`;if(c.length)return `${nm} ${c.map(x=>[x.min?x.min+(lang==='zh'?'分':'min'):'',x.spd?x.spd+'km/h':'',x.inc?(lang==='zh'?'坡度':'incl ')+x.inc:''].filter(Boolean).join(' ')).join(' / ')}`;return nm}).filter((v,i,a)=>a.indexOf(v)===i).join(SEP()))}</td><td data-l="${t('lDone')}">${l.done}%</td><td data-l="RPE">${l.rpe}</td><td data-l="${t('lNote')}">${esc(l.note||'')}</td></tr>`).join('')}</tbody></table>`:`<p class="small">${t('logEmpty')}</p>`}
 function drawWeek(){const log=store.get('log2',[]);const d=new Date();const mon=new Date(d.getFullYear(),d.getMonth(),d.getDate()-((d.getDay()+6)%7)).getTime();
  const wk=log.filter(l=>l.t>=mon);$('#wkDays').textContent=`${new Set(wk.map(l=>new Date(l.t).toDateString())).size} / 2 ${t('days')}`;$('#wkMin').textContent=`${wk.reduce((a,l)=>a+Math.round(l.dur*l.done/100),0)} / 150 ${t('mins')}`}
 

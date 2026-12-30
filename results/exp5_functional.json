@@ -1,4 +1,34 @@
 {
+  "loggingUI": {
+    "n": 6,
+    "pass": 6,
+    "cases": [
+      {
+        "name": "勾「練完加有氧」後同一份菜單有胸與有氧",
+        "pass": true
+      },
+      {
+        "name": "肌力動作依組數出現每組輸入列",
+        "pass": true
+      },
+      {
+        "name": "「＋ 加一組」後多一列且已填數值保留",
+        "pass": true
+      },
+      {
+        "name": "補登日期存為 12/27",
+        "pass": true
+      },
+      {
+        "name": "只記錄有填次數的組（3 組）",
+        "pass": true
+      },
+      {
+        "name": "有氧記錄速度與分鐘",
+        "pass": true
+      }
+    ]
+  },
   "progression": {
     "n": 9,
     "pass": 9,
